@@ -43,12 +43,20 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 
 ---
 
-## 4. Free Collector Utilities
+## 4. Machine-Readable Datasets & Free Collector Utilities
 
-- **AI Card Scanner & 156-Set Lookup**: https://vaulttcg.net/
+### In-Repo Open Datasets (156 Sets / 14,354 Cards)
+- **JSON**: [`sets.json`](./sets.json)
+- **CSV**: [`sets.csv`](./sets.csv)
+- **Fields**: `set_code`, `en_name`, `era`, `category` (`booster`, `promo`, `gift_box`, `starter_deck`), `release_date`, `card_count`, `high_rarity_count`, `holo_count`, `common_count`, `lookup_url`
+
+### Free Collector Utilities & Reference Guides
+- **AI Card Scanner & 156-Set Wall**: https://vaulttcg.net/pages/wall
 - **63:88 Card Centering & PSA 10 Pre-Grading ROI Calculator**: https://vaulttcg.net/pages/centering-roi-calculator
 - **S-CN Authenticity Checker (3x Macro Loupe)**: https://vaulttcg.net/pages/authenticity-check
-- **Collector Guides (Gem Pack, Collect 151, 30thC, CSV10.5C/10.6C)**: https://vaulttcg.net/blogs/guides
+- **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
+- **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
+- **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
 
 ---
 
