@@ -1,0 +1,57 @@
+{
+  "source": "Vault 7 TCG",
+  "website": "https://vaulttcg.net/pages/wall",
+  "canonical_guide": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list",
+  "worth_it_guide": "https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it",
+  "authenticity_checker": "https://vaulttcg.net/pages/authenticity-check",
+  "shipping_facts": "https://vaulttcg.net/pages/vault-7-facts",
+  "randomized_contents": true,
+  "note": "Official pack contents are randomized; specific chase pulls are never guaranteed per pack or box.",
+  "box_formats": [
+    {
+      "product_series": "Gem Pack Vol. 1-2",
+      "set_codes": ["CBB1C", "CBB2C"],
+      "packs_per_box": 15,
+      "cards_per_pack": 4,
+      "total_cards_per_box": 60,
+      "all_foil": true,
+      "notes": "Mainland China exclusive all-foil collector series; Vol. 2 (CBB2C) features Eevee & Eeveelution panorama chases."
+    },
+    {
+      "product_series": "Gem Pack Vol. 3-7",
+      "set_codes": ["CBB3C", "CBB4C", "CBB5C", "CBB6C", "CBB7C"],
+      "packs_per_box": 18,
+      "cards_per_pack": 4,
+      "total_cards_per_box": 72,
+      "all_foil": true,
+      "notes": "Expanded 18-pack all-foil collector format; Vol. 7 (CBB7C) features Trainer's Pokemon."
+    },
+    {
+      "product_series": "30th Anniversary Celebration",
+      "set_codes": ["30thC"],
+      "packs_per_box": 20,
+      "cards_per_pack": 6,
+      "total_cards_per_box": 120,
+      "all_foil": true,
+      "notes": "30th Anniversary commemorative all-foil expansion featuring YOSHIROTTEN RGB Mew variants and FUR Mewtwo ex / Mew ex."
+    },
+    {
+      "product_series": "Mainline Standard / Slim Box",
+      "set_codes": ["CSV1C-CSV10.6C", "151C1-151C4", "CS1aC-CS6.5C", "CSM1aC-CSM2.5C"],
+      "packs_per_box": "15-30",
+      "cards_per_pack": 5,
+      "total_cards_per_box": "75-150",
+      "all_foil": false,
+      "notes": "Traditional multi-pack opening experience; CSV10.5C/10.6C and 151C slim boxes contain 15 packs x 5 cards (75 cards)."
+    },
+    {
+      "product_series": "Mainline Jumbo Box",
+      "set_codes": ["CSV1C-CSV10.6C", "151C1-151C4", "CS1aC-CS6.5C"],
+      "packs_per_box": 6,
+      "cards_per_pack": 20,
+      "total_cards_per_box": 120,
+      "all_foil": false,
+      "notes": "Condensed 6-pack jumbo format with 20 cards per pack (120 cards per box)."
+    }
+  ]
+}
