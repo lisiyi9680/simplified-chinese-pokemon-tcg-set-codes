@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Simplified Chinese Pokémon TCG — 156-Set & 14,354-Card Reference Dataset"
+message: "If you use this Simplified Chinese Pokémon TCG set code dataset or reference guide, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "Vault 7 TCG Contributors"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+url: "https://vaulttcg.net/pages/wall"
+repository-code: "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes"
+keywords:
+  - pokemon-tcg
+  - simplified-chinese-pokemon
+  - open-data
+  - tcg-set-codes
+  - card-database
