@@ -1,2 +1,214 @@
-# simplified-chinese-pokemon-tcg-set-codes
-Complete 156-set / 14,354-card Simplified Chinese Pokemon TCG set code directory, box specs, and authenticity checklist.
+# Simplified Chinese Pokémon TCG — Complete 156-Set & 14,354-Card Reference Guide
+
+A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases—covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
+
+> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Use the [Vault 7 Free S-CN Card Scanner & Index](https://vaulttcg.net/) to look up individual card numbers, English translations, and market comps.
+
+---
+
+## 1. Set Code Prefix Decoder
+
+| Prefix | Era / Product Line | Description |
+| :--- | :--- | :--- |
+| `CBB` | Gem Pack (Gemstone) | China-exclusive all-foil collector booster series (`CBB1C`–`CBB7C`) |
+| `151C` | Collect 151 | 4-wave Kanto 151 series (`151C1` Journey, `151C2` Hope, `151C3` Surprise, `151C4` Gathering) |
+| `30thC` | 30th Anniversary Celebration | Special all-foil commemorative expansion (`30thC`) + `30th-P` promos |
+| `CSV` | Scarlet & Violet Mainline | Numbered Scarlet & Violet expansions (`CSV1C`–`CSV10.6C`) |
+| `CS` | Sword & Shield Mainline | Numbered Sword & Shield expansions (`CS1aC`–`CS6.5C`) |
+| `CSM` | Sun & Moon Mainline | Numbered Sun & Moon expansions (`CSM1aC`–`CSM2.5C`) |
+| `*-P` | Promo / Gift Box Sets | `S-P`, `SV-P`, `30th-P`, `GIFT-CN` promotional and gift-box exclusives |
+
+---
+
+## 2. Official Sealed Booster Box Configurations
+
+| Product Series | Pack Format | Cards / Box | Key Highlights |
+| :--- | :--- | :--- | :--- |
+| **Gem Pack Vol. 1–2** (`CBB1C`–`CBB2C`) | 15 packs × 4 foil cards | 60 foil cards | All-foil packs; Vol. 2 (`CBB2C`) features Eevee & Eeveelution panorama chases |
+| **Gem Pack Vol. 3–7** (`CBB3C`–`CBB7C`) | 18 packs × 4 foil cards | 72 foil cards | Expanded 18-pack all-foil format; Vol. 7 (`CBB7C`) features Trainer's Pokémon |
+| **30th Celebration** (`30thC`) | 20 packs × 6 foil cards | 120 foil cards | YOSHIROTTEN `RGB` Mew variants, `FUR` Mewtwo ex (`134/103`) & Mew ex (`135/103`) |
+| **Mainline Standard Box** (`CSV` / `151C`) | 15–30 packs × 5 cards | 75–150 cards | Traditional multi-pack opening experience |
+| **Mainline Jumbo Box** (`CSV` / `151C`) | 6 jumbo packs × 20 cards | 120 cards | Condensed pack count with higher card volume per wrapper |
+
+*(Note: Official pack contents are randomized; specific hits are never guaranteed per pack or box.)*
+
+---
+
+## 3. Simplified Chinese vs. Japanese vs. English — Authenticity Checkpoints
+
+1. **Japanese Print Quality & Card Back**: Official Simplified Chinese cards are printed in Japan on thicker Japanese cardstock (~0.32–0.34 mm) and carry the traditional Japanese blue card back.
+2. **Set Code Suffix (`C` vs. `F`)**: Mainland China Simplified Chinese sets end in **`C`** (e.g., `CBB2C`, `151C3`, `CSV10.5C`), whereas Traditional Chinese sets (Taiwan/Hong Kong) typically end in `F`.
+3. **Embossed Bottom-Left Watermark**: Authentic high-rarity holographic S-CN cards feature a **tactile, raised Pokémon / Poké Ball embossed stamp** in the bottom-left corner (flat or printed-on stamps indicate counterfeits).
+4. **Interactive Visual Verification**: Use the free [Vault 7 S-CN Authenticity Comparator](https://vaulttcg.net/pages/authenticity-check) (3x synchronized loupe with macro reference photos).
+
+---
+
+## 4. Free Collector Utilities
+
+- **AI Card Scanner & 156-Set Lookup**: https://vaulttcg.net/
+- **63:88 Card Centering & PSA 10 Pre-Grading ROI Calculator**: https://vaulttcg.net/pages/centering-roi-calculator
+- **S-CN Authenticity Checker (3x Macro Loupe)**: https://vaulttcg.net/pages/authenticity-check
+- **Collector Guides (Gem Pack, Collect 151, 30thC, CSV10.5C/10.6C)**: https://vaulttcg.net/blogs/guides
+
+---
+
+## 5. Complete 156-Set Directory (14,354 Indexed Cards)
+
+| Set Code | English Name | Era | Category | Total Cards | High-Rarity Cards |
+| :--- | :--- | :--- | :--- | ---: | ---: |
+| `CSM1aC` | Storming Emergence: Set A (Charizard) | Sun & Moon | booster | 211 | 60 |
+| `CSM1bC` | Storming Emergence: Set B (Rayquaza) | Sun & Moon | booster | 204 | 53 |
+| `CSM1cC` | Storming Emergence: Set C (Gardevoir) | Sun & Moon | booster | 212 | 61 |
+| `CSM1.5C` | Battle Elite | Sun & Moon | booster | 88 | 28 |
+| `CSM2aC` | Shining Synergy: Set A | Sun & Moon | booster | 194 | 44 |
+| `CSM2bC` | Shining Synergy: Set B | Sun & Moon | booster | 193 | 43 |
+| `CSM2cC` | Shining Synergy: Set C | Sun & Moon | booster | 192 | 42 |
+| `CSM2.5C` | Striking Competition | Sun & Moon | booster | 99 | 38 |
+| `CS1bC` | Dynamax Clash: Set B (Yan / Charizard) | Sword & Shield | booster | 199 | 63 |
+| `CS1aC` | Dynamax Clash: Set A (Lei / Pikachu) | Sword & Shield | booster | 217 | 82 |
+| `CS1.5C` | Dynamax Tactics | Sword & Shield | booster | 96 | 41 |
+| `CS2bC` | Vivid Portrayals: Set B (Indigo) | Sword & Shield | booster | 143 | 31 |
+| `CS2aC` | Vivid Portrayals: Set A (Dawn) | Sword & Shield | booster | 143 | 31 |
+| `CS2.5C` | Brilliant Counterattack | Sword & Shield | booster | 79 | 23 |
+| `CS3bC` | Primordial Arts: Set B (Torrent) | Sword & Shield | booster | 179 | 57 |
+| `CS3aC` | Primordial Arts: Set A (Overgrow) | Sword & Shield | booster | 184 | 59 |
+| `CS3.5C` | Scorching Skies | Sword & Shield | booster | 90 | 24 |
+| `CS4bC` | Nine Colors Gathering: Set B (Origin) | Sword & Shield | booster | 177 | 45 |
+| `CS4aC` | Nine Colors Gathering: Set A (Friends) | Sword & Shield | booster | 184 | 52 |
+| `CS4.5C` | Final Flame Dance | Sword & Shield | booster | 83 | 20 |
+| `CS5bC` | Brave Stars: Set B (Courage) | Sword & Shield | booster | 178 | 53 |
+| `CS5aC` | Brave Stars: Set A (Charm) | Sword & Shield | booster | 176 | 53 |
+| `CS5.5C` | Shadow of Glory | Sword & Shield | booster | 89 | 25 |
+| `CS6bC` | Shadow of the Blue Sea: Set B (Pursuit) | Sword & Shield | booster | 172 | 43 |
+| `CS6aC` | Shadow of the Blue Sea: Set A (Roar) | Sword & Shield | booster | 169 | 40 |
+| `CS6.5C` | Victory Star Guide | Sword & Shield | booster | 96 | 26 |
+| `CBB1C` | Gem Pack Vol. 1 | Scarlet & Violet (Exclusive) | booster | 115 | 18 |
+| `CSV1C` | Eternal Beginnings | Scarlet & Violet | booster | 167 | 40 |
+| `151C1` | Collect 151: Journey | Scarlet & Violet (Exclusive) | booster | 186 | 35 |
+| `CSV2C` | Miracle Journey | Scarlet & Violet | booster | 163 | 35 |
+| `151C2` | Collect 151: Hope | Scarlet & Violet (Exclusive) | booster | 186 | 35 |
+| `CBB2C` | Gem Pack Vol. 2 | Scarlet & Violet (Exclusive) | booster | 140 | 20 |
+| `CSV3C` | Fearless Terastal | Scarlet & Violet | booster | 165 | 35 |
+| `151C3` | Collect 151: Surprise | Scarlet & Violet (Exclusive) | booster | 188 | 37 |
+| `151C4` | Collect 151: Gathering | Scarlet & Violet (Exclusive) | booster | 187 | 36 |
+| `CSV4C` | Reward Round | Scarlet & Violet | booster | 165 | 36 |
+| `CSV5C` | Dark Crystal Blaze | Scarlet & Violet | booster | 164 | 35 |
+| `CBB3C` | Gem Pack Vol. 3 | Scarlet & Violet (Exclusive) | booster | 136 | 16 |
+| `CSV6C` | Arcane Truth | Scarlet & Violet | booster | 163 | 35 |
+| `CSV7C` | Blade Awakening | Scarlet & Violet | booster | 259 | 64 |
+| `CBB4C` | Gem Pack Vol. 4 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
+| `CSV8C` | Brilliant Illusions | Scarlet & Violet | booster | 264 | 66 |
+| `CBB5C` | Gem Pack Vol. 5 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
+| `CSV9C` | Stellar Crystal | Scarlet & Violet | booster | 266 | 67 |
+| `CSV9.5C` | Terastal Gathering | Scarlet & Violet | booster | 259 | 59 |
+| `CSV10C` | Chasing Glory Together | Scarlet & Violet | booster | 287 | 65 |
+| `CBB6C` | Gem Pack Vol. 6 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
+| `30thC` | 30th Anniversary Celebration | 30th Anniversary Special | booster | 176 | 32 |
+| `CSV10.6C` | White Flame Surge | Scarlet & Violet | booster | 174 | 88 |
+| `CSV10.5C` | Black Thunder Torrent | Scarlet & Violet | booster | 175 | 88 |
+| `CBB7C` | Gem Pack Vol. 7 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
+| `30th-P` | 30th Anniversary Gift Box Promos | Scarlet & Violet | promo | 45 | 9 |
+| `SV-P` | Scarlet & Violet Gift Box Promos | Scarlet & Violet | promo | 496 | 3 |
+| `S-P` | Sword & Shield Gift Box Promos | Sword & Shield | promo | 225 | 0 |
+| `GIFT-CN` | Vault 7 Gift Box Exclusives | Sword & Shield | promo | 74 | 74 |
+| `151C` | Collect 151 Figure & Display Subset | Scarlet & Violet | gift_box | 185 | 34 |
+| `30thDC` | 30th Anniversary Deluxe Deck Set | Scarlet & Violet | starter_deck | 45 | 0 |
+| `CS0LC` | Pikachu & Eevee Quicksand Display Box | Sword & Shield | gift_box | 4 | 0 |
+| `CS1DC` | Sword & Shield Starter Deck V | Sword & Shield | starter_deck | 230 | 0 |
+| `CS2.1C` | Meowth's Trick Theme Pack | Sword & Shield | gift_box | 10 | 0 |
+| `CS2DaC` | Pokemon TCG Family Box Set | Sword & Shield | starter_deck | 59 | 0 |
+| `CS3DC` | Primal Clash V Starter Deck | Sword & Shield | starter_deck | 183 | 0 |
+| `CS4.1C` | Radiant Energy Binder & Sleeve Gift Box | Sword & Shield | gift_box | 23 | 0 |
+| `CS4DaC` | Start Deck 100 & V Starter Decks | Sword & Shield | starter_deck | 441 | 0 |
+| `CS5.1C` | Radiant Energy Theme Pack Vol. 2 | Sword & Shield | gift_box | 23 | 0 |
+| `CS5DC` | Aquatic Ecosystem & V Starter Decks | Sword & Shield | starter_deck | 163 | 0 |
+| `CS6.1C` | Radiant Energy Theme Pack Vol. 3 | Sword & Shield | gift_box | 24 | 0 |
+| `CSAC` | Dynamax Clash Deck Builder Box | Sword & Shield | gift_box | 24 | 0 |
+| `CSBC` | Primal Clash Verdant Deck Builder Box | Sword & Shield | gift_box | 19 | 0 |
+| `CSCC` | Primal Clash Fierce Deck Builder Box | Sword & Shield | gift_box | 19 | 0 |
+| `CSDC` | Poke Ball / Great Ball Pikachu Celebration Box | Sword & Shield | gift_box | 25 | 0 |
+| `CSEC` | Mewtwo V-UNION Special Collection | Sword & Shield | gift_box | 4 | 0 |
+| `CSEC1` | Greninja V-UNION Special Collection | Sword & Shield | gift_box | 4 | 0 |
+| `CSEC2` | Zacian V-UNION Special Collection | Sword & Shield | gift_box | 4 | 0 |
+| `CSEC4` | Morpeko V-UNION Special Collection | Sword & Shield | gift_box | 8 | 0 |
+| `CSFC4` | Dragon's Return Art Sleeve Gift Boxes | Sword & Shield | gift_box | 26 | 0 |
+| `CSGC` | Pokemon Display Case Gift Box | Sword & Shield | gift_box | 8 | 0 |
+| `CSHC` | Jolteon Premium Evolution Box | Sword & Shield | gift_box | 3 | 0 |
+| `CSHC1` | Flareon Premium Evolution Box | Sword & Shield | gift_box | 3 | 0 |
+| `CSHC2` | Vaporeon Premium Evolution Box | Sword & Shield | gift_box | 3 | 0 |
+| `CSIC` | Trainer's Collection Gift Box | Sword & Shield | gift_box | 8 | 0 |
+| `CSJC` | Ultra Ball Art Illustration Box (Jing) | Sword & Shield | gift_box | 16 | 0 |
+| `CSM1DC` | Sun & Moon Battle Party Starter Decks | Sun & Moon | starter_deck | 345 | 0 |
+| `CSM2.1C` | Radiant Gold Energy Gift Box | Sun & Moon | gift_box | 54 | 0 |
+| `CSM2DC` | Tag Team GX Starter Decks | Sun & Moon | starter_deck | 357 | 0 |
+| `CSMAC` | Arceus & Dialga & Palkia GX Deck Box | Sun & Moon | gift_box | 28 | 0 |
+| `CSMC` | Sun & Moon Card Display Gift Box | Sun & Moon | gift_box | 13 | 0 |
+| `CSMJC` | Poke Ball Box: Shining Pokemon | Sun & Moon | gift_box | 15 | 0 |
+| `CSMLC` | Lillie's Support Exclusive Gift Box | Sun & Moon | gift_box | 5 | 0 |
+| `CSMPaC` | Battle Party Set: Grass | Sun & Moon | starter_deck | 24 | 0 |
+| `CSMPbC` | Battle Party Set: Fire | Sun & Moon | starter_deck | 26 | 0 |
+| `CSMPcC` | Battle Party Set: Water | Sun & Moon | starter_deck | 26 | 0 |
+| `CSMPdC` | Battle Party Set: Lightning | Sun & Moon | starter_deck | 22 | 0 |
+| `CSMPeC` | Battle Party Set: Psychic | Sun & Moon | starter_deck | 22 | 0 |
+| `CSMPfC` | Battle Party Set: Fighting | Sun & Moon | starter_deck | 25 | 0 |
+| `CSMPgC` | Battle Party Set: Darkness | Sun & Moon | starter_deck | 25 | 0 |
+| `CSMPhC` | Battle Party Set: Metal | Sun & Moon | starter_deck | 25 | 0 |
+| `CSMPiC` | Battle Party Reward Pack | Sun & Moon | promo | 48 | 0 |
+| `CSMPjC` | Battle Party Mod Pack: Grass | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPkC` | Battle Party Mod Pack: Fire | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPlC` | Battle Party Mod Pack: Water | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPmC` | Battle Party Mod Pack: Lightning | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPnC` | Battle Party Mod Pack: Psychic | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPoC` | Battle Party Mod Pack: Fighting | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPpC` | Battle Party Mod Pack: Darkness | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMPqC` | Battle Party Mod Pack: Metal | Sun & Moon | starter_deck | 10 | 0 |
+| `CSMYC` | Eevee GX Gift Box Set | Sun & Moon | gift_box | 8 | 0 |
+| `CSNC` | Brilliant Stars Deck Builder Box | Sword & Shield | gift_box | 24 | 0 |
+| `CSOC` | Fusion Strike Deck Builder Box | Sword & Shield | gift_box | 19 | 0 |
+| `CSUC` | Sword & Shield Display Gift Box | Sword & Shield | gift_box | 13 | 0 |
+| `CSV9.5C_Coin` | Eevee Coin Gift Set | Scarlet & Violet | gift_box | 9 | 0 |
+| `CSVE1C1` | Battle Party: Shared Dream (Set 1) | Scarlet & Violet | starter_deck | 127 | 0 |
+| `CSVE1C2` | Battle Party: Shared Dream (Set 2) | Scarlet & Violet | starter_deck | 51 | 0 |
+| `CSVE1pC` | Battle Party: Shared Dream Reward Pack Vol. 1 | Scarlet & Violet | promo | 12 | 0 |
+| `CSVE1pC2` | Battle Party: Shared Dream Reward Pack Vol. 2 | Scarlet & Violet | promo | 12 | 0 |
+| `CSVE2C1` | Battle Party: Shining Dream (Set 1) | Scarlet & Violet | starter_deck | 112 | 0 |
+| `CSVE2C2` | Battle Party: Shining Dream (Set 2) | Scarlet & Violet | starter_deck | 98 | 0 |
+| `CSVE2pC` | Battle Party: Shining Dream Reward Pack Vol. 1 | Scarlet & Violet | promo | 12 | 0 |
+| `CSVE2pC2` | Battle Party: Shining Dream Reward Pack Vol. 2 | Scarlet & Violet | promo | 12 | 0 |
+| `CSVH1C` | Happy Combo Deck Set Vol. 1 | Scarlet & Violet | starter_deck | 67 | 0 |
+| `CSVH1aC` | Happy Combo Mod Pack Vol. 1 | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH1pC` | Happy Combo Reward Pack Vol. 1 | Scarlet & Violet | promo | 14 | 0 |
+| `CSVH2C` | Happy Combo Deck Set Vol. 2 | Scarlet & Violet | starter_deck | 62 | 0 |
+| `CSVH2aC` | Happy Combo Mod Pack Vol. 2 | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH2pC` | Happy Combo Reward Pack Vol. 2 | Scarlet & Violet | promo | 6 | 0 |
+| `CSVH3C` | Happy Combo Deck Set Vol. 3 | Scarlet & Violet | starter_deck | 68 | 0 |
+| `CSVH3aC` | Happy Combo Mod Pack Vol. 3 | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH3pC` | Happy Combo Reward Pack Vol. 3 | Scarlet & Violet | promo | 6 | 0 |
+| `CSVH4C` | Happy Combo Deck Set Vol. 4 | Scarlet & Violet | starter_deck | 65 | 0 |
+| `CSVH4aC` | Happy Combo Mod Pack Vol. 4 | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH4eC` | Happy Combo Booster Vol. 4 | Scarlet & Violet | starter_deck | 49 | 0 |
+| `CSVH4pC` | Happy Combo Reward Pack Vol. 4 | Scarlet & Violet | promo | 14 | 0 |
+| `CSVH5C` | Happy Combo Deck Set Vol. 5 | Scarlet & Violet | starter_deck | 64 | 0 |
+| `CSVH5aC` | Happy Combo Mod Pack Vol. 5 | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH5eC` | Happy Combo Booster Vol. 5 | Scarlet & Violet | starter_deck | 49 | 0 |
+| `CSVH5pC` | Happy Combo Reward Pack Vol. 5 | Scarlet & Violet | promo | 6 | 0 |
+| `CSVH6C` | Happy Combo: Trainer's Pokemon Deck Set | Scarlet & Violet | starter_deck | 59 | 0 |
+| `CSVH6aC` | Happy Combo: Trainer's Pokemon Mod Pack | Scarlet & Violet | starter_deck | 23 | 0 |
+| `CSVH6eC` | Happy Combo: Trainer's Pokemon Booster | Scarlet & Violet | starter_deck | 49 | 0 |
+| `CSVH6pC` | Happy Combo: Trainer's Pokemon Reward Pack | Scarlet & Violet | promo | 14 | 0 |
+| `CSVL1C` | Departure Theme Pack | Scarlet & Violet | gift_box | 141 | 0 |
+| `CSVL2C` | Journey Theme Pack | Scarlet & Violet | gift_box | 139 | 0 |
+| `CSVM1aC` | Master Tactics Deck: Charizard ex | Scarlet & Violet | starter_deck | 33 | 0 |
+| `CSVM1bC` | Master Tactics Deck: Gardevoir ex | Scarlet & Violet | starter_deck | 33 | 0 |
+| `CSVM1cC` | Master Tactics Deck: Miraidon ex | Scarlet & Violet | starter_deck | 28 | 0 |
+| `CSVM2aC` | Master Tactics Deck: Raging Bolt ex | Scarlet & Violet | starter_deck | 31 | 0 |
+| `CSVM2bC` | Master Tactics Deck: Dragapult ex | Scarlet & Violet | starter_deck | 34 | 0 |
+| `CSVM2cC` | Master Tactics Deck: Gholdengo ex | Scarlet & Violet | starter_deck | 32 | 0 |
+| `CSVNC` | Kitakami Theme Pack (5-Card) | Scarlet & Violet | gift_box | 44 | 0 |
+| `CSVSC` | Pokemon Battle Academy (S-CN) | Scarlet & Violet | starter_deck | 74 | 0 |
+| `CSXC` | Giratina VSTAR Deck Builder Gift Box | Sword & Shield | gift_box | 20 | 0 |
+| `CSYC` | Level Ball Art Illustration Box (Ju) | Sword & Shield | gift_box | 16 | 0 |
+| `CSZC` | Ditto's Box Collector Gift Set | Scarlet & Violet | gift_box | 68 | 0 |
+| `PROMO21` | Scarlet & Violet Special Promos | Scarlet & Violet | promo | 1 | 0 |
+| `PROMOENG` | Black & White Energy Theme Pack | Scarlet & Violet | gift_box | 8 | 0 |
+| `SM-P` | Sun & Moon Event & Championship Promos | Sun & Moon | promo | 53 | 0 |
