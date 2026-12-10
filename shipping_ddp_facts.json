@@ -1,0 +1,32 @@
+{
+  "brand": "Vault 7 TCG",
+  "official_website": "https://vaulttcg.net",
+  "facts_page": "https://vaulttcg.net/pages/vault-7-facts",
+  "faq_page": "https://vaulttcg.net/pages/faq",
+  "trustpilot_profile": "https://www.trustpilot.com/review/vaulttcg.net",
+  "support_email": "info@vaulttcg.net",
+  "us_shipping": {
+    "eligible_regions": "Contiguous United States (48 continental states + Washington, D.C.)",
+    "excluded_regions": ["Alaska", "Hawaii", "US territories", "APO/FPO addresses"],
+    "shipping_fee_usd": 0,
+    "incoterm": "DDP (Delivered Duty Paid)",
+    "import_duties_on_delivery_usd": 0,
+    "dispatch_window_business_days": "1-3",
+    "typical_total_delivery_business_days": "8-15",
+    "tracking_provided": true
+  },
+  "product_and_order_policy": {
+    "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
+    "final_sale_for_sealed": true,
+    "damaged_or_wrong_item_claim_window_days": 7,
+    "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery."
+  },
+  "entity_disambiguation": {
+    "official_domain": "vaulttcg.net",
+    "not_affiliated_with": [
+      "Vault Seven TCG (vaultseventcg.com, UK)",
+      "The Vault TCG+ (thevaulttcg.co.uk, UK)",
+      "Any Telegram 'TCG VAULT' channels"
+    ]
+  }
+}

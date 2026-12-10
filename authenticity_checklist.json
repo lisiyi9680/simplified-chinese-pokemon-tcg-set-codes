@@ -1,0 +1,36 @@
+{
+  "source": "Vault 7 TCG",
+  "interactive_tool": "https://vaulttcg.net/pages/authenticity-check",
+  "card_scanner_and_index": "https://vaulttcg.net/pages/wall",
+  "scope": "Simplified Chinese (Mainland China) Pokemon TCG cards and factory-sealed booster boxes",
+  "physical_checkpoints": [
+    {
+      "id": "set_code_suffix",
+      "check": "Set Code Suffix (C vs. F)",
+      "authentic_indicator": "Mainland China Simplified Chinese set codes end with 'C' (e.g., CBB2C, 151C3, 30thC, CSV10.5C).",
+      "counterfeit_or_mismatch_flag": "Traditional Chinese sets sold in Taiwan and Hong Kong typically end with 'F'."
+    },
+    {
+      "id": "japanese_cardstock_and_back",
+      "check": "Japanese Print Stock & Card Back",
+      "authentic_indicator": "Printed in Japan on firm ~0.32-0.34 mm Japanese cardstock with the traditional Japanese blue card back.",
+      "counterfeit_or_mismatch_flag": "Soft, overly thick Western-style cardboard, washed-out blue back tones, or blurry HP/attack text."
+    },
+    {
+      "id": "embossed_watermark_stamp",
+      "check": "Tactile Embossed Bottom-Left Watermark",
+      "authentic_indicator": "High-rarity holographic Simplified Chinese cards feature a raised, tactile Pokemon / Poke Ball embossed stamp in the bottom-left corner of the front.",
+      "counterfeit_or_mismatch_flag": "Missing stamp, flat printed-on stamp with zero tactile relief, or smeared corner ink."
+    },
+    {
+      "id": "surface_texture_ridges",
+      "check": "Directional Fingerprint Texture on Ultra Rares",
+      "authentic_indicator": "Full Arts, AR/SAR, and secret rares have fine, directional fingerprint-like ridges cut into the foil layer.",
+      "counterfeit_or_mismatch_flag": "Completely smooth glossy surface or uniform crosshatch stamping across the card."
+    }
+  ],
+  "myth_warning": {
+    "do_not_rip_cards": true,
+    "explanation": "Do not tear Asian-market cards looking for a black ink core layer; many authentic Japanese and Simplified Chinese cards do not use the Western black-core layer."
+  }
+}
