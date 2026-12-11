@@ -46,9 +46,10 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 ## 4. Machine-Readable Datasets & Free Collector Utilities
 
 ### In-Repo Open Datasets (156 Sets / 14,354 Cards)
-- **JSON**: [`sets.json`](./sets.json)
-- **CSV**: [`sets.csv`](./sets.csv)
-- **Fields**: `set_code`, `en_name`, `era`, `category` (`booster`, `promo`, `gift_box`, `starter_deck`), `release_date`, `card_count`, `high_rarity_count`, `holo_count`, `common_count`, `lookup_url`
+- **Full 156-Set Directory (JSON / CSV)**: [`sets.json`](./sets.json) · [`sets.csv`](./sets.csv) (`set_code`, `en_name`, `era`, `category`, `release_date`, `card_count`, `high_rarity_count`, `holo_count`, `common_count`, `lookup_url`)
+- **Sealed Booster Box Configurations**: [`box_specs.json`](./box_specs.json) (5 official S-CN box formats: `CBB1C–2C`, `CBB3C–7C`, `30thC`, `Standard/Slim`, `Jumbo`)
+- **Physical Authenticity Checkpoints**: [`authenticity_checklist.json`](./authenticity_checklist.json) (`C` vs. `F` suffix, Japanese cardstock, tactile embossed stamp, directional foil texture)
+- **US DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US DDP shipping, `$0` duties on delivery, `8–15 business days`, disambiguation)
 
 ### Free Collector Utilities & Reference Guides
 - **AI Card Scanner & 156-Set Wall**: https://vaulttcg.net/pages/wall
