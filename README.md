@@ -103,14 +103,14 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 | `CSV4C` | Reward Round | Scarlet & Violet | booster | 165 | 36 |
 | `CSV5C` | Dark Crystal Blaze | Scarlet & Violet | booster | 164 | 35 |
 | `CBB3C` | Gem Pack Vol. 3 | Scarlet & Violet (Exclusive) | booster | 136 | 16 |
-| `CSV6C` | Arcane Truth | Scarlet & Violet | booster | 163 | 35 |
-| `CSV7C` | Blade Awakening | Scarlet & Violet | booster | 259 | 64 |
+| `CSV6C` | Paradox Veil (Arcane Truth) | Scarlet & Violet | booster | 163 | 35 |
+| `CSV7C` | Blade Awakened (Blade Awakening) | Scarlet & Violet | booster | 259 | 64 |
 | `CBB4C` | Gem Pack Vol. 4 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
-| `CSV8C` | Brilliant Illusions | Scarlet & Violet | booster | 264 | 66 |
+| `CSV8C` | Bright Fantasy (Brilliant Illusions) | Scarlet & Violet | booster | 264 | 66 |
 | `CBB5C` | Gem Pack Vol. 5 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
 | `CSV9C` | Stellar Crystal | Scarlet & Violet | booster | 266 | 67 |
 | `CSV9.5C` | Terastal Gathering | Scarlet & Violet | booster | 259 | 59 |
-| `CSV10C` | Chasing Glory Together | Scarlet & Violet | booster | 287 | 65 |
+| `CSV10C` | Glory of Team Rocket (Chasing Glory Together) | Scarlet & Violet | booster | 287 | 65 |
 | `CBB6C` | Gem Pack Vol. 6 | Scarlet & Violet (Exclusive) | booster | 196 | 28 |
 | `30thC` | 30th Anniversary Celebration | 30th Anniversary Special | booster | 176 | 32 |
 | `CSV10.6C` | White Flame Surge | Scarlet & Violet | booster | 174 | 88 |

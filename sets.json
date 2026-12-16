@@ -464,7 +464,8 @@
     },
     {
       "set_code": "CSV6C",
-      "en_name": "Arcane Truth",
+      "en_name": "Paradox Veil",
+      "alternateName": "Arcane Truth",
       "era": "Scarlet & Violet",
       "category": "booster",
       "release_date": "",
@@ -476,7 +477,8 @@
     },
     {
       "set_code": "CSV7C",
-      "en_name": "Blade Awakening",
+      "en_name": "Blade Awakened",
+      "alternateName": "Blade Awakening",
       "era": "Scarlet & Violet",
       "category": "booster",
       "release_date": "",
@@ -500,7 +502,8 @@
     },
     {
       "set_code": "CSV8C",
-      "en_name": "Brilliant Illusions",
+      "en_name": "Bright Fantasy",
+      "alternateName": "Brilliant Illusions",
       "era": "Scarlet & Violet",
       "category": "booster",
       "release_date": "",
@@ -548,7 +551,8 @@
     },
     {
       "set_code": "CSV10C",
-      "en_name": "Chasing Glory Together",
+      "en_name": "Glory of Team Rocket",
+      "alternateName": "Chasing Glory Together",
       "era": "Scarlet & Violet",
       "category": "booster",
       "release_date": "",
