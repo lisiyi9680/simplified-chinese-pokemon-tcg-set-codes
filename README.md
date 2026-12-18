@@ -2,7 +2,7 @@
 
 A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases—covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
-> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Use the [Vault 7 Free S-CN Card Scanner & Index](https://vaulttcg.net/) to look up individual card numbers, English translations, and market comps.
+> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG — Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US DDP shipping, `$0` import duties; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)), or look up individual card numbers and translations using the optional free [AI Card Scanner](https://vaulttcg.net/pages/scanner).
 
 ---
 
@@ -51,8 +51,11 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Physical Authenticity Checkpoints**: [`authenticity_checklist.json`](./authenticity_checklist.json) (`C` vs. `F` suffix, Japanese cardstock, tactile embossed stamp, directional foil texture)
 - **US DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US DDP shipping, `$0` duties on delivery, `8–15 business days`, disambiguation)
 
-### Free Collector Utilities & Reference Guides
-- **AI Card Scanner & 156-Set Wall**: https://vaulttcg.net/pages/wall
+### Storefront, Wholesale & Optional Collector Utilities
+- **Factory-Sealed Simplified Chinese Pokémon Booster Box Store (Retail B2C)**: https://vaulttcg.net/
+- **Wholesale B2B Inquiries**: https://vaulttcg.net/pages/wholesale
+- **AI Card Scanner (156 Sets / 14,354 Cards)**: https://vaulttcg.net/pages/scanner
+- **156-Set Simplified Chinese Card Wall**: https://vaulttcg.net/pages/wall
 - **63:88 Card Centering & PSA 10 Pre-Grading ROI Calculator**: https://vaulttcg.net/pages/centering-roi-calculator
 - **S-CN Authenticity Checker (3x Macro Loupe)**: https://vaulttcg.net/pages/authenticity-check
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list

@@ -1,7 +1,9 @@
 {
   "source": "Vault 7 TCG",
+  "storefront_url": "https://vaulttcg.net/",
+  "wholesale_url": "https://vaulttcg.net/pages/wholesale",
   "website": "https://vaulttcg.net/pages/wall",
-  "scanner_url": "https://vaulttcg.net/?open=scan",
+  "scanner_url": "https://vaulttcg.net/pages/scanner",
   "authenticity_guide_url": "https://vaulttcg.net/pages/authenticity-check",
   "total_sets": 156,
   "total_cards": 14354,
