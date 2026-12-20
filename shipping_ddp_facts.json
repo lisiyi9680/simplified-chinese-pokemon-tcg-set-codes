@@ -17,9 +17,16 @@
   },
   "product_and_order_policy": {
     "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
+    "no_preorders_policy": "Official release-day in-stock inventory only; no preorders on unreleased sets.",
     "final_sale_for_sealed": true,
     "damaged_or_wrong_item_claim_window_days": 7,
     "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery."
+  },
+  "wholesale_b2b": {
+    "url": "https://vaulttcg.net/pages/wholesale",
+    "tiers": ["5 Boxes", "10 Boxes", "Case"],
+    "per_pack_benchmark": "Select 10-box Gem Pack DDP tiers start under $1.45/pack (e.g. CBB6C, CBB4C).",
+    "target_buyers": ["US local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Resellers"]
   },
   "entity_disambiguation": {
     "official_domain": "vaulttcg.net",
