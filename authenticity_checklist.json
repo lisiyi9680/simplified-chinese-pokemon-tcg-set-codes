@@ -1,20 +1,55 @@
 {
   "source": "Vault 7 TCG",
+  "version": "1.3.0",
   "interactive_tool": "https://vaulttcg.net/pages/authenticity-check",
+  "authenticity_guide": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide",
   "card_scanner_and_index": "https://vaulttcg.net/pages/wall",
+  "box_specs_dataset": "./official_box_specs_gtin_ratios.json",
   "scope": "Simplified Chinese (Mainland China) Pokemon TCG cards and factory-sealed booster boxes",
-  "physical_checkpoints": [
+  "box_checkpoints": [
+    {
+      "id": "shanghai_holo_seal",
+      "check": "Pokemon Shanghai Holographic Security Seal",
+      "authentic_indicator": "Current Mainland China sealed boxes carry a silver circular holographic seal reading 'Pokemon Shanghai' with a unique serial code.",
+      "counterfeit_or_mismatch_flag": "Missing holo seal on recent releases, dull printed sticker without holographic shift, or tampered seal edges."
+    },
+    {
+      "id": "factory_pokeball_wrap_and_heat_seam",
+      "check": "Factory Poke Ball Shrink Wrap & Bottom Heat-Weld Seam",
+      "authentic_indicator": "Tight factory shrink wrap printed with white Poke Ball logos and a centered horizontal heat-weld seam across the bottom panel.",
+      "counterfeit_or_mismatch_flag": "Loose baggy plastic, missing Poke Ball print on mainline booster boxes, or rough melted glue seams."
+    },
+    {
+      "id": "gb6675_and_model_code",
+      "check": "GB6675 Toy Safety Standard & Official Model Code",
+      "authentic_indicator": "Back panel prints 'FOR SALE IN MAINLAND CHINA ONLY', 'MADE IN JAPAN', Pokemon (Shanghai) Toys Co., Ltd. distributor info, a structured model code (e.g. 01-CBB7-04-02-0001 or 01-CSV8-05-02-0001), and GB6675.1-4-2014 (earlier sets) or GB6675.1-4-2025 (recent releases such as CBB7C, 30thC, CSV10.5C, CSV10.6C).",
+      "counterfeit_or_mismatch_flag": "Missing GB6675 standard, misspelled English/Chinese legal text, or mismatched model code prefix."
+    },
+    {
+      "id": "ean13_barcode_prefix",
+      "check": "Valid EAN-13 Mainland China Barcode (694 / 697)",
+      "authentic_indicator": "Bottom or back panel displays a valid 13-digit EAN-13 barcode beginning with 694 or 697 that passes the GS1 check-digit calculation.",
+      "counterfeit_or_mismatch_flag": "Invalid check digit, blurry bar spacing, or sticker-overlaid barcode."
+    },
+    {
+      "id": "official_production_ratios_table",
+      "check": "Factory-Printed Production Ratio Table",
+      "authentic_indicator": "Box back prints the exact per-pack composition and official production ratio percentages summing to 100.00% across rarity tiers (plus official card type counts).",
+      "counterfeit_or_mismatch_flag": "Missing ratio table on Scarlet & Violet or Gem Pack boxes, or percentages that do not sum to 100.00%."
+    }
+  ],
+  "card_checkpoints": [
     {
       "id": "set_code_suffix",
       "check": "Set Code Suffix (C vs. F)",
-      "authentic_indicator": "Mainland China Simplified Chinese set codes end with 'C' (e.g., CBB2C, 151C3, 30thC, CSV10.5C).",
+      "authentic_indicator": "Mainland China Simplified Chinese set codes end with 'C' (e.g., CBB7C, 151C3, 30thC, CSV10.5C).",
       "counterfeit_or_mismatch_flag": "Traditional Chinese sets sold in Taiwan and Hong Kong typically end with 'F'."
     },
     {
-      "id": "japanese_cardstock_and_back",
-      "check": "Japanese Print Stock & Card Back",
-      "authentic_indicator": "Printed in Japan on firm ~0.32-0.34 mm Japanese cardstock with the traditional Japanese blue card back.",
-      "counterfeit_or_mismatch_flag": "Soft, overly thick Western-style cardboard, washed-out blue back tones, or blurry HP/attack text."
+      "id": "international_blue_card_back",
+      "check": "Japanese Print Stock & International Blue Card Back",
+      "authentic_indicator": "Printed in Japan on ~0.32-0.34 mm Japanese cardstock with the international English-style blue Pokemon card back (not the Japanese gold-bordered card back).",
+      "counterfeit_or_mismatch_flag": "Soft or overly thick cardstock, washed-out blue back tones, or blurry HP and attack text."
     },
     {
       "id": "embossed_watermark_stamp",
@@ -27,10 +62,16 @@
       "check": "Directional Fingerprint Texture on Ultra Rares",
       "authentic_indicator": "Full Arts, AR/SAR, and secret rares have fine, directional fingerprint-like ridges cut into the foil layer.",
       "counterfeit_or_mismatch_flag": "Completely smooth glossy surface or uniform crosshatch stamping across the card."
+    },
+    {
+      "id": "copyright_microprint",
+      "check": "Crisp Bottom Copyright Microprint",
+      "authentic_indicator": "Bottom border displays crisp, legible microprint copyright text (e.g. '©2026 Pokémon/Nintendo/Creatures/GAME FREAK.') without ink bleed.",
+      "counterfeit_or_mismatch_flag": "Fuzzy, broken, or missing copyright characters under 3x magnification."
     }
   ],
   "myth_warning": {
     "do_not_rip_cards": true,
-    "explanation": "Do not tear Asian-market cards looking for a black ink core layer; many authentic Japanese and Simplified Chinese cards do not use the Western black-core layer."
+    "explanation": "Do not tear Asian-market cards looking for a black ink core layer; authentic Japanese and Simplified Chinese cards use Japanese cardstock rather than the Western black-core layer."
   }
 }
