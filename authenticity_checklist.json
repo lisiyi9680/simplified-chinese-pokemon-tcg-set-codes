@@ -1,7 +1,6 @@
 {
   "source": "Vault 7 TCG",
-  "version": "1.3.0",
-  "interactive_tool": "https://vaulttcg.net/pages/authenticity-check",
+  "version": "1.3.6",
   "authenticity_guide": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide",
   "box_specs_dataset": "./official_box_specs_gtin_ratios.json",
   "scope": "Simplified Chinese (Mainland China) Pokemon TCG cards and factory-sealed booster boxes",
