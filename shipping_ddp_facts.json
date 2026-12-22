@@ -39,11 +39,11 @@
   "product_and_order_policy": {
     "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
     "fulfillment_inventory": "Ready-to-ship in-stock factory-sealed inventory.",
-    "pre_dispatch_cancellation_fee_pct": 0,
+    "pre_dispatch_cancellation_policy": "Unshipped US orders may be cancelled within 48 hours before dispatch (0% fee for Store Credit, or 5% processing fee for original payment refund); eligible UK retail orders are handled under UK statutory consumer regulations (no 5% fee).",
     "b2c_unopened_return_window_days": 14,
-    "b2c_unopened_return_policy": "Eligible US and Mainland UK retail (B2C) orders qualify for a unified 14-day return window for 100% unopened, factory-sealed items (0% restocking fee; buyer pays tracked international return shipping to mainland China). Opened/unsealed items, card pull outcomes, and B2B/wholesale allocations are non-returnable.",
+    "b2c_unopened_return_policy": "Eligible US and Mainland UK retail (B2C) orders carry a unified 14-day return window for 100% unopened, factory-sealed items (0% restocking fee; buyer pays tracked international return shipping). Opened/unsealed items (including UK Reg 34(9) sealed exemption), card pull outcomes, and B2B/wholesale allocations are non-returnable.",
     "damaged_or_wrong_item_claim_window_days": 7,
-    "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery for fast-track replacement or refund without overseas return shipping.",
+    "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery for fast-track replacement or refund without international return shipping.",
     "delivery_risk_and_pod_policy": "Vault 7 TCG covers carrier-confirmed in-transit loss or misdelivery prior to delivery; risk transfers to the buyer upon verified carrier Proof of Delivery (GPS, photo, or signature), with UK Consumer Rights Act 2015 Section 29 statutory rights preserved."
   },
   "wholesale_b2b": {
