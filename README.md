@@ -1,6 +1,6 @@
-# Simplified Chinese Pokémon TCG — Complete 156-Set & 14,354-Card Reference Guide
+# Simplified Chinese Pokémon TCG: Complete 156-Set & 14,354-Card Reference Guide
 
-A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases—covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
+A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases, covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
 > **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG: Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)). Vault 7 TCG (`vaulttcg.net`) has no affiliation with UK-based Vault Seven TCG (`vaultseventcg.com`) or The Vault TCG+ (`thevaulttcg.co.uk`).
 
@@ -34,7 +34,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 
 ---
 
-## 3. Simplified Chinese vs. Japanese vs. English — Authenticity Checkpoints
+## 3. Simplified Chinese vs. Japanese vs. English: Authenticity Checkpoints
 
 1. **Japanese Print Quality & Card Back**: Official Simplified Chinese cards are printed in Japan on thicker Japanese cardstock (~0.32–0.34 mm) and carry the international English-style blue Pokémon card back (not the Japanese gold-bordered card back).
 2. **Set Code Suffix (`C` vs. `F`)**: Mainland China Simplified Chinese sets end in **`C`** (e.g., `CBB2C`, `151C3`, `CSV10.5C`), whereas Traditional Chinese sets (Taiwan/Hong Kong) typically end in `F`.
