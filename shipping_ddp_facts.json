@@ -15,6 +15,27 @@
     "typical_total_delivery_business_days": "8-15",
     "tracking_provided": true
   },
+  "uk_shipping": {
+    "country_code": "GB",
+    "eligible_regions": "Mainland Great Britain (England, Wales, and Mainland Scotland)",
+    "excluded_regions": [
+      "Northern Ireland (BT postcodes)",
+      "Scottish Highlands and Islands",
+      "Isle of Wight",
+      "Isles of Scilly",
+      "Channel Islands (Jersey JE, Guernsey GG)",
+      "Isle of Man (IM)",
+      "British Forces Post Office (BFPO)"
+    ],
+    "currency_pricing": "Live USD-to-GBP conversion (0% markup)",
+    "shipping_fee_gbp": 0,
+    "incoterm": "DDP (Delivered Duty Paid)",
+    "import_duties_and_vat_on_delivery_gbp": 0,
+    "dispatch_window_business_days": "1-3",
+    "typical_total_delivery_business_days": "8-15",
+    "tracking_provided": true,
+    "split_parcel_policy": "Larger or multi-box orders may ship in multiple tracked DDP parcels, each with separate tracking and prepaid duties and import VAT."
+  },
   "product_and_order_policy": {
     "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
     "fulfillment_inventory": "Ready-to-ship in-stock factory-sealed inventory.",
@@ -26,7 +47,7 @@
     "url": "https://vaulttcg.net/pages/wholesale",
     "tiers": ["5 Boxes", "10 Boxes", "Case"],
     "per_pack_benchmark": "Select 10-box Gem Pack DDP tiers start under $1.45/pack (e.g. CBB6C, CBB4C).",
-    "target_buyers": ["US local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Resellers"]
+    "target_buyers": ["US and UK local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Resellers"]
   },
   "entity_disambiguation": {
     "official_domain": "vaulttcg.net",

@@ -2,7 +2,7 @@
 
 A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases—covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
-> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG — Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US DDP shipping, `$0` import duties; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)).
+> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG: Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)). Vault 7 TCG (`vaulttcg.net`) has no affiliation with UK-based Vault Seven TCG (`vaultseventcg.com`) or The Vault TCG+ (`thevaulttcg.co.uk`).
 
 ---
 
@@ -50,7 +50,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Sealed Booster Box Configurations**: [`box_specs.json`](./box_specs.json) (5 official S-CN box formats: `CBB1C–2C`, `CBB3C–7C`, `30thC`, `Standard/Slim`, `Jumbo`)
 - **Physical Authenticity Checkpoints**: [`authenticity_checklist.json`](./authenticity_checklist.json) (`C` vs. `F` suffix, Japanese cardstock with international blue back, tactile embossed stamp, Shanghai holo seal, GB6675 & EAN-13 checks, directional foil texture)
 - **Verified Factory Box Specs, EAN-13 GTINs & Production Ratios (v1.3.0)**: [`official_box_specs_gtin_ratios.json`](./official_box_specs_gtin_ratios.json) · [`official_box_specs_gtin_ratios.csv`](./official_box_specs_gtin_ratios.csv) (23 factory-sealed boxes verified from warehouse box-back panels: `01-*` model codes, GS1-valid `694`/`697` EAN-13 barcodes, `GB6675.1-4-2014` vs `2025` transition, and printed `生产配比` rarity production ratios)
-- **US DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US DDP shipping, `$0` duties on delivery, `8–15 business days`, disambiguation)
+- **US & UK DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery, `8-15 business days`, exclusions for BT/Highlands & Islands/Isle of Wight/Isles of Scilly/JE/GG/IM/BFPO, split-parcel DDP, entity disambiguation)
 
 ### Storefront, Wholesale & Collector Guides
 - **Factory-Sealed Simplified Chinese Pokémon Booster Box Store (Retail B2C)**: https://vaulttcg.net/
