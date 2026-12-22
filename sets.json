@@ -2,9 +2,8 @@
   "source": "Vault 7 TCG",
   "storefront_url": "https://vaulttcg.net/",
   "wholesale_url": "https://vaulttcg.net/pages/wholesale",
-  "website": "https://vaulttcg.net/pages/wall",
-  "scanner_url": "https://vaulttcg.net/pages/scanner",
-  "authenticity_guide_url": "https://vaulttcg.net/pages/authenticity-check",
+  "website": "https://vaulttcg.net/",
+  "authenticity_guide_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide",
   "total_sets": 156,
   "total_cards": 14354,
   "sets": [
@@ -18,7 +17,7 @@
       "high_rarity_count": 60,
       "holo_count": 45,
       "common_count": 106,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM1bC",
@@ -30,7 +29,7 @@
       "high_rarity_count": 53,
       "holo_count": 45,
       "common_count": 106,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM1cC",
@@ -42,7 +41,7 @@
       "high_rarity_count": 61,
       "holo_count": 45,
       "common_count": 106,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM1.5C",
@@ -54,7 +53,7 @@
       "high_rarity_count": 28,
       "holo_count": 19,
       "common_count": 41,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2aC",
@@ -66,7 +65,7 @@
       "high_rarity_count": 44,
       "holo_count": 40,
       "common_count": 110,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2bC",
@@ -78,7 +77,7 @@
       "high_rarity_count": 43,
       "holo_count": 36,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2cC",
@@ -90,7 +89,7 @@
       "high_rarity_count": 42,
       "holo_count": 37,
       "common_count": 113,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2.5C",
@@ -102,7 +101,7 @@
       "high_rarity_count": 38,
       "holo_count": 21,
       "common_count": 40,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS1bC",
@@ -114,7 +113,7 @@
       "high_rarity_count": 63,
       "holo_count": 35,
       "common_count": 101,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS1aC",
@@ -126,7 +125,7 @@
       "high_rarity_count": 82,
       "holo_count": 41,
       "common_count": 94,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS1.5C",
@@ -138,7 +137,7 @@
       "high_rarity_count": 41,
       "holo_count": 18,
       "common_count": 37,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS2bC",
@@ -150,7 +149,7 @@
       "high_rarity_count": 31,
       "holo_count": 27,
       "common_count": 85,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS2aC",
@@ -162,7 +161,7 @@
       "high_rarity_count": 31,
       "holo_count": 28,
       "common_count": 84,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS2.5C",
@@ -174,7 +173,7 @@
       "high_rarity_count": 23,
       "holo_count": 15,
       "common_count": 41,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS3bC",
@@ -186,7 +185,7 @@
       "high_rarity_count": 57,
       "holo_count": 32,
       "common_count": 90,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS3aC",
@@ -198,7 +197,7 @@
       "high_rarity_count": 59,
       "holo_count": 33,
       "common_count": 92,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS3.5C",
@@ -210,7 +209,7 @@
       "high_rarity_count": 24,
       "holo_count": 20,
       "common_count": 46,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS4bC",
@@ -222,7 +221,7 @@
       "high_rarity_count": 45,
       "holo_count": 32,
       "common_count": 100,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS4aC",
@@ -234,7 +233,7 @@
       "high_rarity_count": 52,
       "holo_count": 34,
       "common_count": 98,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS4.5C",
@@ -246,7 +245,7 @@
       "high_rarity_count": 20,
       "holo_count": 20,
       "common_count": 43,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS5bC",
@@ -258,7 +257,7 @@
       "high_rarity_count": 53,
       "holo_count": 37,
       "common_count": 88,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS5aC",
@@ -270,7 +269,7 @@
       "high_rarity_count": 53,
       "holo_count": 38,
       "common_count": 85,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS5.5C",
@@ -282,7 +281,7 @@
       "high_rarity_count": 25,
       "holo_count": 21,
       "common_count": 43,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS6bC",
@@ -294,7 +293,7 @@
       "high_rarity_count": 43,
       "holo_count": 35,
       "common_count": 94,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS6aC",
@@ -306,7 +305,7 @@
       "high_rarity_count": 40,
       "holo_count": 34,
       "common_count": 95,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS6.5C",
@@ -318,7 +317,7 @@
       "high_rarity_count": 26,
       "holo_count": 24,
       "common_count": 46,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB1C",
@@ -330,7 +329,7 @@
       "high_rarity_count": 18,
       "holo_count": 42,
       "common_count": 55,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV1C",
@@ -342,7 +341,7 @@
       "high_rarity_count": 40,
       "holo_count": 29,
       "common_count": 98,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "151C1",
@@ -354,7 +353,7 @@
       "high_rarity_count": 35,
       "holo_count": 37,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV2C",
@@ -366,7 +365,7 @@
       "high_rarity_count": 35,
       "holo_count": 24,
       "common_count": 104,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "151C2",
@@ -378,7 +377,7 @@
       "high_rarity_count": 35,
       "holo_count": 37,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB2C",
@@ -390,7 +389,7 @@
       "high_rarity_count": 20,
       "holo_count": 48,
       "common_count": 72,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV3C",
@@ -402,7 +401,7 @@
       "high_rarity_count": 35,
       "holo_count": 27,
       "common_count": 103,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "151C3",
@@ -414,7 +413,7 @@
       "high_rarity_count": 37,
       "holo_count": 37,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "151C4",
@@ -426,7 +425,7 @@
       "high_rarity_count": 36,
       "holo_count": 37,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV4C",
@@ -438,7 +437,7 @@
       "high_rarity_count": 36,
       "holo_count": 28,
       "common_count": 101,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV5C",
@@ -450,7 +449,7 @@
       "high_rarity_count": 35,
       "holo_count": 27,
       "common_count": 102,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB3C",
@@ -462,7 +461,7 @@
       "high_rarity_count": 16,
       "holo_count": 48,
       "common_count": 72,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV6C",
@@ -475,7 +474,7 @@
       "high_rarity_count": 35,
       "holo_count": 26,
       "common_count": 102,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV7C",
@@ -488,7 +487,7 @@
       "high_rarity_count": 64,
       "holo_count": 42,
       "common_count": 153,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB4C",
@@ -500,7 +499,7 @@
       "high_rarity_count": 28,
       "holo_count": 56,
       "common_count": 112,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV8C",
@@ -513,7 +512,7 @@
       "high_rarity_count": 66,
       "holo_count": 44,
       "common_count": 154,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB5C",
@@ -525,7 +524,7 @@
       "high_rarity_count": 28,
       "holo_count": 56,
       "common_count": 112,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV9C",
@@ -537,7 +536,7 @@
       "high_rarity_count": 67,
       "holo_count": 42,
       "common_count": 157,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV9.5C",
@@ -549,7 +548,7 @@
       "high_rarity_count": 59,
       "holo_count": 73,
       "common_count": 127,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV10C",
@@ -562,7 +561,7 @@
       "high_rarity_count": 65,
       "holo_count": 53,
       "common_count": 169,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB6C",
@@ -574,7 +573,7 @@
       "high_rarity_count": 28,
       "holo_count": 56,
       "common_count": 112,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "30thC",
@@ -586,7 +585,7 @@
       "high_rarity_count": 32,
       "holo_count": 28,
       "common_count": 116,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV10.6C",
@@ -598,7 +597,7 @@
       "high_rarity_count": 88,
       "holo_count": 16,
       "common_count": 70,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV10.5C",
@@ -610,7 +609,7 @@
       "high_rarity_count": 88,
       "holo_count": 16,
       "common_count": 71,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CBB7C",
@@ -622,7 +621,7 @@
       "high_rarity_count": 28,
       "holo_count": 56,
       "common_count": 112,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "30th-P",
@@ -634,7 +633,7 @@
       "high_rarity_count": 9,
       "holo_count": 0,
       "common_count": 36,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "SV-P",
@@ -646,7 +645,7 @@
       "high_rarity_count": 3,
       "holo_count": 0,
       "common_count": 493,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "S-P",
@@ -658,7 +657,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 225,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "GIFT-CN",
@@ -670,7 +669,7 @@
       "high_rarity_count": 74,
       "holo_count": 0,
       "common_count": 0,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "151C",
@@ -682,7 +681,7 @@
       "high_rarity_count": 34,
       "holo_count": 37,
       "common_count": 114,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "30thDC",
@@ -694,7 +693,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 45,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS0LC",
@@ -706,7 +705,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 4,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS1DC",
@@ -718,7 +717,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 230,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS2.1C",
@@ -730,7 +729,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS2DaC",
@@ -742,7 +741,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 59,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS3DC",
@@ -754,7 +753,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 183,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS4.1C",
@@ -766,7 +765,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS4DaC",
@@ -778,7 +777,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 441,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS5.1C",
@@ -790,7 +789,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS5DC",
@@ -802,7 +801,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 163,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CS6.1C",
@@ -814,7 +813,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 24,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSAC",
@@ -826,7 +825,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 24,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSBC",
@@ -838,7 +837,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 19,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSCC",
@@ -850,7 +849,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 19,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSDC",
@@ -862,7 +861,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 25,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSEC",
@@ -874,7 +873,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 4,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSEC1",
@@ -886,7 +885,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 4,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSEC2",
@@ -898,7 +897,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 4,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSEC4",
@@ -910,7 +909,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 8,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSFC4",
@@ -922,7 +921,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 26,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSGC",
@@ -934,7 +933,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 8,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSHC",
@@ -946,7 +945,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 3,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSHC1",
@@ -958,7 +957,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 3,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSHC2",
@@ -970,7 +969,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 3,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSIC",
@@ -982,7 +981,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 8,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSJC",
@@ -994,7 +993,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 16,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM1DC",
@@ -1006,7 +1005,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 345,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2.1C",
@@ -1018,7 +1017,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 54,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSM2DC",
@@ -1030,7 +1029,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 357,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMAC",
@@ -1042,7 +1041,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 28,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMC",
@@ -1054,7 +1053,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 13,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMJC",
@@ -1066,7 +1065,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 15,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMLC",
@@ -1078,7 +1077,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 5,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPaC",
@@ -1090,7 +1089,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 24,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPbC",
@@ -1102,7 +1101,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 26,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPcC",
@@ -1114,7 +1113,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 26,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPdC",
@@ -1126,7 +1125,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 22,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPeC",
@@ -1138,7 +1137,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 22,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPfC",
@@ -1150,7 +1149,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 25,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPgC",
@@ -1162,7 +1161,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 25,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPhC",
@@ -1174,7 +1173,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 25,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPiC",
@@ -1186,7 +1185,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 48,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPjC",
@@ -1198,7 +1197,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPkC",
@@ -1210,7 +1209,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPlC",
@@ -1222,7 +1221,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPmC",
@@ -1234,7 +1233,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPnC",
@@ -1246,7 +1245,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPoC",
@@ -1258,7 +1257,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPpC",
@@ -1270,7 +1269,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMPqC",
@@ -1282,7 +1281,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 10,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSMYC",
@@ -1294,7 +1293,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 8,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSNC",
@@ -1306,7 +1305,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 24,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSOC",
@@ -1318,7 +1317,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 19,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSUC",
@@ -1330,7 +1329,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 13,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSV9.5C_Coin",
@@ -1342,7 +1341,7 @@
       "high_rarity_count": 0,
       "holo_count": 3,
       "common_count": 6,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE1C1",
@@ -1354,7 +1353,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 127,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE1C2",
@@ -1366,7 +1365,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 51,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE1pC",
@@ -1378,7 +1377,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 12,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE1pC2",
@@ -1390,7 +1389,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 12,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE2C1",
@@ -1402,7 +1401,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 112,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE2C2",
@@ -1414,7 +1413,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 98,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE2pC",
@@ -1426,7 +1425,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 12,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVE2pC2",
@@ -1438,7 +1437,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 12,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH1C",
@@ -1450,7 +1449,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 67,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH1aC",
@@ -1462,7 +1461,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH1pC",
@@ -1474,7 +1473,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 14,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH2C",
@@ -1486,7 +1485,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 62,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH2aC",
@@ -1498,7 +1497,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH2pC",
@@ -1510,7 +1509,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 6,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH3C",
@@ -1522,7 +1521,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 68,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH3aC",
@@ -1534,7 +1533,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH3pC",
@@ -1546,7 +1545,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 6,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH4C",
@@ -1558,7 +1557,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 65,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH4aC",
@@ -1570,7 +1569,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH4eC",
@@ -1582,7 +1581,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 49,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH4pC",
@@ -1594,7 +1593,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 14,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH5C",
@@ -1606,7 +1605,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 64,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH5aC",
@@ -1618,7 +1617,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH5eC",
@@ -1630,7 +1629,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 49,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH5pC",
@@ -1642,7 +1641,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 6,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH6C",
@@ -1654,7 +1653,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 59,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH6aC",
@@ -1666,7 +1665,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 23,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH6eC",
@@ -1678,7 +1677,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 49,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVH6pC",
@@ -1690,7 +1689,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 14,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVL1C",
@@ -1702,7 +1701,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 141,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVL2C",
@@ -1714,7 +1713,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 139,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM1aC",
@@ -1726,7 +1725,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 33,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM1bC",
@@ -1738,7 +1737,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 33,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM1cC",
@@ -1750,7 +1749,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 28,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM2aC",
@@ -1762,7 +1761,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 31,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM2bC",
@@ -1774,7 +1773,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 34,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVM2cC",
@@ -1786,7 +1785,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 32,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVNC",
@@ -1798,7 +1797,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 44,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSVSC",
@@ -1810,7 +1809,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 74,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSXC",
@@ -1822,7 +1821,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 20,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSYC",
@@ -1834,7 +1833,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 16,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "CSZC",
@@ -1846,7 +1845,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 68,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "PROMO21",
@@ -1858,7 +1857,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 1,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "PROMOENG",
@@ -1870,7 +1869,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 8,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     },
     {
       "set_code": "SM-P",
@@ -1882,7 +1881,7 @@
       "high_rarity_count": 0,
       "holo_count": 0,
       "common_count": 53,
-      "lookup_url": "https://vaulttcg.net/pages/wall"
+      "lookup_url": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
     }
   ]
 }

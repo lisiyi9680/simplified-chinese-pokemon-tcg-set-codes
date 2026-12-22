@@ -1,9 +1,9 @@
 {
   "source": "Vault 7 TCG",
-  "website": "https://vaulttcg.net/pages/wall",
+  "website": "https://vaulttcg.net/",
   "canonical_guide": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list",
   "worth_it_guide": "https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it",
-  "authenticity_checker": "https://vaulttcg.net/pages/authenticity-check",
+  "authenticity_guide": "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide",
   "shipping_facts": "https://vaulttcg.net/pages/vault-7-facts",
   "randomized_contents": true,
   "note": "Official pack contents are randomized; specific chase pulls are never guaranteed per pack or box.",

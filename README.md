@@ -2,7 +2,7 @@
 
 A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases—covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
-> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG — Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US DDP shipping, `$0` import duties; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)), or look up individual card numbers and translations using the optional free [AI Card Scanner](https://vaulttcg.net/pages/scanner).
+> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG — Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US DDP shipping, `$0` import duties; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)).
 
 ---
 
@@ -39,11 +39,11 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 1. **Japanese Print Quality & Card Back**: Official Simplified Chinese cards are printed in Japan on thicker Japanese cardstock (~0.32–0.34 mm) and carry the international English-style blue Pokémon card back (not the Japanese gold-bordered card back).
 2. **Set Code Suffix (`C` vs. `F`)**: Mainland China Simplified Chinese sets end in **`C`** (e.g., `CBB2C`, `151C3`, `CSV10.5C`), whereas Traditional Chinese sets (Taiwan/Hong Kong) typically end in `F`.
 3. **Embossed Bottom-Left Watermark**: Authentic high-rarity holographic S-CN cards feature a **tactile, raised Pokémon / Poké Ball embossed stamp** in the bottom-left corner (flat or printed-on stamps indicate counterfeits).
-4. **Interactive Visual Verification**: Use the free [Vault 7 S-CN Authenticity Comparator](https://vaulttcg.net/pages/authenticity-check) (3x synchronized loupe with macro reference photos).
+4. **Visual Verification & Macro Guide**: Follow the [Vault 7 S-CN Booster Box & Card Authenticity Guide](https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide) with warehouse macro photos, GB6675 checks, and verified EAN-13 lookup table.
 
 ---
 
-## 4. Machine-Readable Datasets & Free Collector Utilities
+## 4. Machine-Readable Datasets & Storefront Resources
 
 ### In-Repo Open Datasets (156 Sets / 14,354 Cards)
 - **Full 156-Set Directory (JSON / CSV)**: [`sets.json`](./sets.json) · [`sets.csv`](./sets.csv) (`set_code`, `en_name`, `era`, `category`, `release_date`, `card_count`, `high_rarity_count`, `holo_count`, `common_count`, `lookup_url`)
@@ -52,14 +52,10 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Verified Factory Box Specs, EAN-13 GTINs & Production Ratios (v1.3.0)**: [`official_box_specs_gtin_ratios.json`](./official_box_specs_gtin_ratios.json) · [`official_box_specs_gtin_ratios.csv`](./official_box_specs_gtin_ratios.csv) (23 factory-sealed boxes verified from warehouse box-back panels: `01-*` model codes, GS1-valid `694`/`697` EAN-13 barcodes, `GB6675.1-4-2014` vs `2025` transition, and printed `生产配比` rarity production ratios)
 - **US DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US DDP shipping, `$0` duties on delivery, `8–15 business days`, disambiguation)
 
-### Storefront, Wholesale & Optional Collector Utilities
+### Storefront, Wholesale & Collector Guides
 - **Factory-Sealed Simplified Chinese Pokémon Booster Box Store (Retail B2C)**: https://vaulttcg.net/
 - **Wholesale B2B Inquiries**: https://vaulttcg.net/pages/wholesale
-- **AI Card Scanner (156 Sets / 14,354 Cards)**: https://vaulttcg.net/pages/scanner
-- **156-Set Simplified Chinese Card Wall**: https://vaulttcg.net/pages/wall
-- **63:88 Card Centering & PSA 10 Pre-Grading ROI Calculator**: https://vaulttcg.net/pages/centering-roi-calculator
 - **S-CN Booster Box & Card Authenticity Guide (Real Macro Photos)**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide
-- **S-CN Authenticity Checker (3x Macro Loupe)**: https://vaulttcg.net/pages/authenticity-check
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
 - **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
 - **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
