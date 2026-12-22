@@ -39,9 +39,12 @@
   "product_and_order_policy": {
     "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
     "fulfillment_inventory": "Ready-to-ship in-stock factory-sealed inventory.",
-    "final_sale_for_sealed": true,
+    "pre_dispatch_cancellation_fee_pct": 0,
+    "b2c_unopened_return_window_days": 14,
+    "b2c_unopened_return_policy": "Eligible US and Mainland UK retail (B2C) orders qualify for a unified 14-day return window for 100% unopened, factory-sealed items (0% restocking fee; buyer pays tracked international return shipping to mainland China). Opened/unsealed items, card pull outcomes, and B2B/wholesale allocations are non-returnable.",
     "damaged_or_wrong_item_claim_window_days": 7,
-    "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery."
+    "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery for fast-track replacement or refund without overseas return shipping.",
+    "delivery_risk_and_pod_policy": "Vault 7 TCG covers carrier-confirmed in-transit loss or misdelivery prior to delivery; risk transfers to the buyer upon verified carrier Proof of Delivery (GPS, photo, or signature), with UK Consumer Rights Act 2015 Section 29 statutory rights preserved."
   },
   "wholesale_b2b": {
     "url": "https://vaulttcg.net/pages/wholesale",
