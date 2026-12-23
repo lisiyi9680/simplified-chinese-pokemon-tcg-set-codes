@@ -48,9 +48,22 @@
   },
   "wholesale_b2b": {
     "url": "https://vaulttcg.net/pages/wholesale",
-    "tiers": ["5 Boxes", "10 Boxes", "Case"],
-    "per_pack_benchmark": "Select 10-box Gem Pack DDP tiers start under $1.45/pack (e.g. CBB6C, CBB4C).",
-    "target_buyers": ["US and UK local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Resellers"]
+    "inquiry_email": "info@vaulttcg.net",
+    "eligible_markets": [
+      "Contiguous United States (USD DDP, $0 shipping & $0 import duties)",
+      "Mainland Great Britain (GBP DDP at live 0% FX markup, £0 shipping & £0 duties/UK VAT)"
+    ],
+    "no_strict_moq": true,
+    "tiers": ["1 Box sample", "5 Boxes self-serve", "10 Boxes self-serve", "Master Case allocation"],
+    "per_pack_benchmark": "Select 10-box Gem Pack DDP tiers start under $1.45 USD/pack (e.g. CBB6C at $1.38/pack, CBB4C); Mainland Great Britain buyers see equivalent live GBP pricing with 0% FX markup.",
+    "packing_verification": "Pre-dispatch packing photos/videos matched to tracking numbers within 1-3 business days; initial wholesale orders settle via secure Shopify Order Invoices.",
+    "recommended_inquiry_fields": [
+      "Set codes (e.g. CBB6C, CBB7C, CSV8C, 30thC)",
+      "Box or master-case quantity",
+      "Destination US state or Mainland UK postcode",
+      "Store or break channel (LGS, Whatnot, eBay Live, TikTok Shop)"
+    ],
+    "target_buyers": ["US and Mainland Great Britain local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Online collectibles resellers"]
   },
   "entity_disambiguation": {
     "official_domain": "vaulttcg.net",
