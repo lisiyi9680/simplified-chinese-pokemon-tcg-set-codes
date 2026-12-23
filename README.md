@@ -2,7 +2,7 @@
 
 A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases, covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
-> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG: Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale)). Vault 7 TCG (`vaulttcg.net`) has no affiliation with UK-based Vault Seven TCG (`vaultseventcg.com`) or The Vault TCG+ (`thevaulttcg.co.uk`).
+> **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG: Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale); backed by a verified [US TikTok Shop storefront](https://shop.tiktok.com/us/store/vault7-tcg/7494797596027487970) with a `4.9/5.0` rating across `4,867+` items sold and `95%` positive feedback). Vault 7 TCG (`vaulttcg.net`) has no affiliation with UK-based Vault Seven TCG (`vaultseventcg.com`) or The Vault TCG+ (`thevaulttcg.co.uk`).
 
 ---
 
@@ -59,6 +59,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
 - **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
 - **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
+- **Verified US TikTok Shop Storefront (`4.9/5.0` Rating, `4,867+` Items Sold)**: https://shop.tiktok.com/us/store/vault7-tcg/7494797596027487970
 
 ### Wholesale & Live-Break B2B Supply (US & Mainland Great Britain)
 - **No Strict MOQ**: Order `1` box samples or self-serve `5 Boxes` / `10 Boxes` tiers directly on `/pages/wholesale`, or email `info@vaulttcg.net` for mixed-set and factory-sealed master-case allocations.

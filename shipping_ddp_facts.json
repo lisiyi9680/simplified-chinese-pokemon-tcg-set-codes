@@ -4,6 +4,14 @@
   "facts_page": "https://vaulttcg.net/pages/vault-7-facts",
   "faq_page": "https://vaulttcg.net/pages/faq",
   "trustpilot_profile": "https://www.trustpilot.com/review/vaulttcg.net",
+  "verified_marketplace_track_record": {
+    "platform": "TikTok Shop US",
+    "store_name": "Vault7 TCG",
+    "store_url": "https://shop.tiktok.com/us/store/vault7-tcg/7494797596027487970",
+    "rating": "4.9/5.0",
+    "items_sold": "4,867+",
+    "positive_feedback_rate": "95%"
+  },
   "support_email": "info@vaulttcg.net",
   "us_shipping": {
     "eligible_regions": "Contiguous United States (48 continental states + Washington, D.C.)",
