@@ -1,0 +1,540 @@
+{
+    "version":  "1.4.3",
+    "updated":  "2026-12-24",
+    "total_verified_skus":  59,
+    "storefront":  "https://vaulttcg.net/",
+    "notes":  "GS1 Modulo-10 verified EAN-13 barcodes for factory-sealed Simplified Chinese Pokemon TCG and Riftbound single-unit boxes/sets.",
+    "items":  [
+                  {
+                      "gtin13":  "6977321129816",
+                      "set_code":  "CBB2C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372711074",
+                      "set_code":  "CBB3C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372714754",
+                      "set_code":  "CBB4C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372717076",
+                      "set_code":  "CBB5C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600401310",
+                      "set_code":  "CBB6C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600404090",
+                      "set_code":  "CBB7C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600405783",
+                      "set_code":  "30thC",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600403161",
+                      "set_code":  "CSV10.6C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600403123",
+                      "set_code":  "CSV10.5C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6942600400214",
+                      "set_code":  "CSV10C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372718882",
+                      "set_code":  "CSV9.5C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372719025",
+                      "set_code":  "CSV9C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372719032",
+                      "set_code":  "CSV9C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372716291",
+                      "set_code":  "CSV8C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372716307",
+                      "set_code":  "CSV8C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372714723",
+                      "set_code":  "CSV7C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6978372714730",
+                      "set_code":  "CSV7C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321121629",
+                      "set_code":  "151C3",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321128086",
+                      "set_code":  "CSV6C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321128079",
+                      "set_code":  "CSV5C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321123500",
+                      "set_code":  "CSV5C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321128062",
+                      "set_code":  "CSV4C",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6975272831673",
+                      "set_code":  "CS3bC",
+                      "product_name":  null,
+                      "box_format":  null,
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/"
+                  },
+                  {
+                      "gtin13":  "6977321121568",
+                      "set_code":  "151C1",
+                      "product_name":  "Collect 151 Vol. 1 Journey Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-journey-vol-1-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121605",
+                      "set_code":  "151C1",
+                      "product_name":  "Collect 151 Vol. 1 Journey Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-journey-vol-1-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121575",
+                      "set_code":  "151C2",
+                      "product_name":  "Collect 151 Vol. 2 Hope Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-hope-vol-2-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121612",
+                      "set_code":  "151C2",
+                      "product_name":  "Collect 151 Vol. 2 Hope Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-hope-vol-2-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121582",
+                      "set_code":  "151C3",
+                      "product_name":  "Collect 151 Vol. 3 Surprise Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-surprise-vol-3-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121599",
+                      "set_code":  "151C4",
+                      "product_name":  "Collect 151 Vol. 4 Gathering Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-gathering-vol-4-booster-box"
+                  },
+                  {
+                      "gtin13":  "6977321121636",
+                      "set_code":  "151C4",
+                      "product_name":  "Collect 151 Vol. 4 Gathering Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_shopify_live",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-gathering-vol-4-booster-box"
+                  },
+                  {
+                      "gtin13":  "6942600403147",
+                      "set_code":  "CSV10.5C",
+                      "product_name":  "Black Thunder Torrent (Black Bolt, CSV10.5C) Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "gs1_cross_verified",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-black-thunder-torrent-booster-box"
+                  },
+                  {
+                      "gtin13":  "6942600403185",
+                      "set_code":  "CSV10.6C",
+                      "product_name":  "White Flame Surge (White Flare, CSV10.6C) Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "gs1_cross_verified",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-white-flame-surge-booster-box"
+                  },
+                  {
+                      "gtin13":  "6975272831666",
+                      "set_code":  "CS3aC",
+                      "product_name":  "Primordial Arts Venusaur (Set A, CS3aC) Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 25 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "gs1_cross_verified",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-primordial-arts-venusaur-booster-box"
+                  },
+                  {
+                      "gtin13":  "6976645712926",
+                      "set_code":  "RIFTBOUND-SFD",
+                      "product_name":  "Riftbound Vol. 2 Spiritforged Simplified Chinese Booster Box (Standard)",
+                      "box_format":  "Standard (24 packs)",
+                      "category":  "Trading Card Game",
+                      "verification_source":  "gs1_cross_verified",
+                      "storefront_url":  "https://vaulttcg.net/products/riftbound-league-of-legends-tcg-simplified-chinese-spiritforged-vol-2-jumbo-booster-box-1"
+                  },
+                  {
+                      "gtin13":  "6977321124088",
+                      "set_code":  "CBB1C",
+                      "product_name":  "Gem Pack Vol. 1 Booster Box (CBB1C)",
+                      "box_format":  "15 packs x 4 foil cards",
+                      "category":  "Booster Box",
+                      "verification_source":  "gs1_cross_verified",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-1-booster-box"
+                  },
+                  {
+                      "gtin13":  "6942600400221",
+                      "set_code":  "CSV10C",
+                      "product_name":  "Glory of Team Rocket (CSV10C) Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
+                      "category":  "Booster Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-glory-of-team-rocket-booster-box"
+                  },
+                  {
+                      "gtin13":  "6942600454095",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Celebration Dream Painting Pikachu Figure Blind Box",
+                      "box_format":  "Single Blind Box",
+                      "category":  "Figure",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/30th-celebration-dream-painting-pikachu-figure-blind-box"
+                  },
+                  {
+                      "gtin13":  "6942600446298",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Grass)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446304",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Fire)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446311",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Water)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446328",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Lightning)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446335",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Psychic)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446342",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Fighting)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446359",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Darkness)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6942600446366",
+                      "set_code":  "PROMOENG",
+                      "product_name":  "Black \u0026 White Energy Set (Metal)",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/black-white-energy-set"
+                  },
+                  {
+                      "gtin13":  "6975272836463",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Umbreon Card Display Set",
+                      "box_format":  "Single Display Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/umbreon-card-display-set"
+                  },
+                  {
+                      "gtin13":  "6975272836494",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Mew Card Display Set",
+                      "box_format":  "Single Display Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/mew-card-display-set"
+                  },
+                  {
+                      "gtin13":  "6942600400313",
+                      "set_code":  "CBB-BADGE",
+                      "product_name":  "Gem Pack Badge Set",
+                      "box_format":  "Single Collector Set",
+                      "category":  "Collectible Accessories",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-pack-badge-set"
+                  },
+                  {
+                      "gtin13":  "6942600438903",
+                      "set_code":  "30thC",
+                      "product_name":  "The 30th Celebration - Day \u0026 Night Gift Box",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/the-30th-celebration-day-night-gift-box"
+                  },
+                  {
+                      "gtin13":  "6942600436626",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Anniversary Celebration Coin Set",
+                      "box_format":  "Single Coin Set",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-chinese-30th-anniversary-celebration-themed-coin-set"
+                  },
+                  {
+                      "gtin13":  "6942600405578",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Celebration Espeon Deluxe Card Set",
+                      "box_format":  "Single Deluxe Set",
+                      "category":  "Card Set",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/30th-celebration-espeon-deluxe-card-set"
+                  },
+                  {
+                      "gtin13":  "6942600405585",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Celebration Umbreon Deluxe Card Set",
+                      "box_format":  "Single Deluxe Set",
+                      "category":  "Card Set",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/30th-celebration-umbreon-deluxe-card-set"
+                  },
+                  {
+                      "gtin13":  "6942600438880",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Celebration Greninja Card Display Set",
+                      "box_format":  "Single Display Set",
+                      "category":  "Card Set",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/30th-celebration-greninja-card-display-set"
+                  },
+                  {
+                      "gtin13":  "6942600438897",
+                      "set_code":  "30thC",
+                      "product_name":  "30th Celebration Sylveon Card Display Set",
+                      "box_format":  "Single Display Set",
+                      "category":  "Card Set",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/30th-celebration-sylveon-card-display-set"
+                  },
+                  {
+                      "gtin13":  "6975272834698",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Poke Ball Gift Box: Pikachu Legendary Celebration",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/poke-ball-gift-box-pikachu-legendary-celebration"
+                  },
+                  {
+                      "gtin13":  "6975272834704",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Great Ball Gift Box: Pikachu Legendary Celebration",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/great-ball-gift-box-pikachu-legendary-celebration"
+                  },
+                  {
+                      "gtin13":  "6975272835466",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Dragons Return Ultra Necrozma Advanced Gift Box",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/dragon-s-return-ultra-necrozma-advanced-gift-box"
+                  },
+                  {
+                      "gtin13":  "6975272837101",
+                      "set_code":  "CSIC",
+                      "product_name":  "Trainer Collection Gift Box",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-simplified-chinese-trainer-collection-gift-box"
+                  },
+                  {
+                      "gtin13":  "6942600404076",
+                      "set_code":  "GIFT-CN",
+                      "product_name":  "Dragon Boat Festival 2026 Collectors Gift Box",
+                      "box_format":  "Single Gift Box",
+                      "category":  "Collection Box",
+                      "verification_source":  "warehouse_box_back_photo",
+                      "storefront_url":  "https://vaulttcg.net/products/dragon-boat-festival-2026-collector-s-gift-box"
+                  }
+              ]
+}

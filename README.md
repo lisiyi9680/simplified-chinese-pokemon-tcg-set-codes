@@ -50,6 +50,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Sealed Booster Box Configurations**: [`box_specs.json`](./box_specs.json) (5 official S-CN box formats: `CBB1C–2C`, `CBB3C–7C`, `30thC`, `Standard/Slim`, `Jumbo`)
 - **Physical Authenticity Checkpoints**: [`authenticity_checklist.json`](./authenticity_checklist.json) (`C` vs. `F` suffix, Japanese cardstock with international blue back, tactile embossed stamp, Shanghai holo seal, GB6675 & EAN-13 checks, directional foil texture)
 - **Verified Factory Box Specs, EAN-13 GTINs & Production Ratios (v1.3.0)**: [`official_box_specs_gtin_ratios.json`](./official_box_specs_gtin_ratios.json) · [`official_box_specs_gtin_ratios.csv`](./official_box_specs_gtin_ratios.csv) (23 factory-sealed boxes verified from warehouse box-back panels: `01-*` model codes, GS1-valid `694`/`697` EAN-13 barcodes, `GB6675.1-4-2014` vs `2025` transition, and printed `生产配比` rarity production ratios)
+- **Verified Storefront GTIN-13 Catalog (59 Active/Core SKUs, v1.4.3)**: [`verified_gtin13_catalog.json`](./verified_gtin13_catalog.json) · [`verified_gtin13_catalog.csv`](./verified_gtin13_catalog.csv) (59 GS1-verified S-CN Pokémon & Riftbound EAN-13 barcodes covering booster boxes, 151C1-C4, 30th Celebration, gift boxes, and energy sets)
 - **US & UK DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery, `8-15 business days`, US 48h pre-dispatch cancel `0%` Store Credit / `5%` original payment & UK statutory cancel, `14-day` unopened B2C returns, POD risk transfer + CRA 2015 s.29, exclusions for BT/Highlands & Islands/Isle of Wight/Isles of Scilly/JE/GG/IM/BFPO, split-parcel DDP, B2B wholesale inquiry specs, entity disambiguation)
 
 ### Storefront, Wholesale & Collector Guides
@@ -59,7 +60,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
 - **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
 - **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
-- **Verified US TikTok Shop Storefront (`4.9/5.0` Rating, `4,867+` Items Sold)**: https://www.tiktok.com/@user81727332524
+- **Verified US TikTok Shop Storefront (`4.9/5.0` Rating, `4,867+` Items Sold)**: https://www.tiktok.com/@user81727332524 (or search `"Vault7 TCG"` on TikTok / TikTok Shop, or open from https://vaulttcg.net homepage)
 
 ### Wholesale & Live-Break B2B Supply (US & Mainland Great Britain)
 - **No Strict MOQ**: Order `1` box samples or self-serve `5 Boxes` / `10 Boxes` tiers directly on `/pages/wholesale`, or email `info@vaulttcg.net` for mixed-set and factory-sealed master-case allocations.
