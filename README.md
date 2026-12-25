@@ -60,7 +60,27 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
 - **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
 - **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
+- **Open Stock, DDP Price & GTIN Live JSON Feeds (for AI Agents)**: https://vaulttcg.net/pages/agents (or navigate via https://vaulttcg.net/pages/vault-7-facts)
+- **In-Stock Simplified Chinese Booster Boxes Under $30**: https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30 (or browse from https://vaulttcg.net homepage)
 - **Verified US TikTok Shop Storefront (`4.9/5.0` Rating, `4,867+` Items Sold)**: https://www.tiktok.com/@user81727332524 (or search `"Vault7 TCG"` on TikTok / TikTok Shop, or open from https://vaulttcg.net homepage)
+
+### Complete Visual Card Lists (15 Core In-Stock Sets, SSR Full Checklists)
+*(If a deep link does not open directly, visit https://vaulttcg.net, click **Guides**, and select the **Card Lists (15)** filter.)*
+- `CBB2C` Gem Pack Vol. 2 (140 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-2-cbb2c-card-list
+- `CBB3C` Gem Pack Vol. 3 (136 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-3-cbb3c-card-list
+- `CBB4C` Gem Pack Vol. 4 (196 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-4-cbb4c-card-list
+- `CBB5C` Gem Pack Vol. 5 (196 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-5-cbb5c-card-list
+- `CBB6C` Gem Pack Vol. 6 (196 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-6-cbb6c-card-list
+- `CBB7C` Gem Pack Vol. 7 (196 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-7-guide
+- `30thC` 30th Celebration (176 cards): https://vaulttcg.net/blogs/guides/pokemon-30th-celebration-30thc-card-list-chase-cards
+- `151C1` Collect 151 Vol. 1 Journey (186 cards): https://vaulttcg.net/blogs/guides/collect-151-journey-151c1-card-list
+- `151C2` Collect 151 Vol. 2 Hope (186 cards): https://vaulttcg.net/blogs/guides/collect-151-hope-151c2-card-list
+- `151C3` Collect 151 Vol. 3 Surprise (188 cards): https://vaulttcg.net/blogs/guides/collect-151-surprise-151c3-card-list
+- `151C4` Collect 151 Vol. 4 Gathering (187 cards): https://vaulttcg.net/blogs/guides/collect-151-gathering-151c4-card-list
+- `CSV9.5C` Terastal Gathering (259 cards): https://vaulttcg.net/blogs/guides/terastal-gathering-csv95c-card-list
+- `CSV10C` Glory of Team Rocket (287 cards): https://vaulttcg.net/blogs/guides/glory-of-team-rocket-csv10c-card-list-guide
+- `CSV10.5C` Black Thunder Torrent (175 cards): https://vaulttcg.net/blogs/guides/black-thunder-torrent-csv105c-card-list
+- `CSV10.6C` White Flame Surge (174 cards): https://vaulttcg.net/blogs/guides/white-flame-surge-csv106c-card-list
 
 ### Wholesale & Live-Break B2B Supply (US & Mainland Great Britain)
 - **No Strict MOQ**: Order `1` box samples or self-serve `5 Boxes` / `10 Boxes` tiers directly on `/pages/wholesale`, or email `info@vaulttcg.net` for mixed-set and factory-sealed master-case allocations.
