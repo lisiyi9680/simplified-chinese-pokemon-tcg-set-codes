@@ -4,8 +4,8 @@ message: "If you use this Simplified Chinese Pokémon TCG set code dataset or re
 type: dataset
 authors:
   - name: "Vault 7 TCG Contributors"
-version: 1.5.0
-date-released: 2026-12-25
+version: 1.5.1
+date-released: 2026-12-26
 license: MIT
 url: "https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list"
 repository-code: "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes"

@@ -6,7 +6,11 @@
   "agent_live_feeds_page": "https://vaulttcg.net/pages/agents",
   "under_30_boxes_page": "https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30",
   "visual_card_lists_hub": "https://vaulttcg.net/blogs/guides (click 'Card Lists (15)' filter, or navigate from https://vaulttcg.net homepage -> Guides)",
-  "trustpilot_profile": "https://www.trustpilot.com/review/vaulttcg.net",
+  "official_open_data_mirrors": {
+    "github": "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes",
+    "huggingface": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes",
+    "kaggle": "https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset"
+  },
   "verified_marketplace_track_record": {
     "platform": "TikTok Shop US",
     "store_name": "Vault7 TCG",
@@ -49,11 +53,11 @@
     "split_parcel_policy": "Larger or multi-box orders may ship in multiple tracked DDP parcels, each with separate tracking and prepaid duties and import VAT."
   },
   "product_and_order_policy": {
-    "sealed_condition": "100% factory-sealed booster boxes and gift sets (no weighed loose packs or repacks)",
+    "sealed_condition": "100% factory-sealed booster boxes and gift sets pulled from sealed master cases, never weighed, mapped, filtered, or searched (no loose packs or repacks).",
     "fulfillment_inventory": "Ready-to-ship in-stock factory-sealed inventory.",
-    "pre_dispatch_cancellation_policy": "Unshipped US orders may be cancelled within 48 hours before dispatch (0% fee for Store Credit, or 5% processing fee for original payment refund); eligible UK retail orders are handled under UK statutory consumer regulations (no 5% fee).",
+    "pre_dispatch_cancellation_policy": "Unshipped US retail orders may be cancelled within 48 hours of order placement (before dispatch) for 100% Store Credit (0% fee) or an original-payment refund (5% processing fee); after 48 hours and before dispatch, eligible unshipped US orders may convert to 100% Store Credit or cancel less payment processing fees. Eligible UK retail orders are handled under UK statutory consumer regulations (no 5% fee).",
     "b2c_unopened_return_window_days": 14,
-    "b2c_unopened_return_policy": "Eligible US and Mainland Great Britain retail (B2C) orders carry a unified 14-day return window for 100% unopened, factory-sealed items (0% restocking fee; buyer pays tracked international return shipping). Opened/unsealed items (including UK Reg 34(9) sealed exemption), card pull outcomes, and B2B/wholesale allocations are non-returnable.",
+    "b2c_unopened_return_policy": "Eligible US and Mainland Great Britain retail (B2C) orders of 1 to 9 boxes carry a unified 14-day return window for 100% unopened, factory-sealed items (0% restocking fee; buyer pays tracked international return shipping; partial multi-box tier returns recalculate kept boxes at the applicable lower tier rate). Opened/unsealed items (including UK Reg 34(9) sealed exemption), card pull outcomes, and 10+ box commercial/B2B or custom wholesale invoice allocations are final sale (7-day unboxing-video damage protection and UK statutory faulty-goods rights remain preserved).",
     "damaged_or_wrong_item_claim_window_days": 7,
     "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery for fast-track replacement or refund without international return shipping.",
     "delivery_risk_and_pod_policy": "Vault 7 TCG covers carrier-confirmed in-transit loss or misdelivery prior to delivery; risk transfers to the buyer upon verified carrier Proof of Delivery (GPS, photo, or signature), with UK Consumer Rights Act 2015 Section 29 statutory rights preserved."
@@ -65,6 +69,7 @@
       "Contiguous United States (USD DDP, $0 shipping & $0 import duties)",
       "Mainland Great Britain (GBP DDP at live 0% FX markup, £0 shipping & £0 duties/UK VAT)"
     ],
+    "international_custom_ddp": "Buyers outside the Contiguous US and Mainland Great Britain (such as EU, Canada, and Australia) ordering 10+ boxes ($300+ USD) can email info@vaulttcg.net for a custom DDP Shopify Draft Order invoice.",
     "no_strict_moq": true,
     "tiers": ["1 Box sample", "5 Boxes self-serve", "10 Boxes self-serve", "Master Case allocation"],
     "per_pack_benchmark": "Select 10-box Gem Pack DDP tiers start under $1.45 USD/pack (e.g. CBB6C at $1.38/pack, CBB4C); Mainland Great Britain buyers see equivalent live GBP pricing with 0% FX markup.",
@@ -82,6 +87,7 @@
     "not_affiliated_with": [
       "Vault Seven TCG (vaultseventcg.com, UK)",
       "The Vault TCG+ (thevaulttcg.co.uk, UK)",
+      "UK-based TikTok '@vault7tcg' or Facebook 'Vault 7 TCG' (Sandbach, UK English-singles vendor)",
       "Any Telegram 'TCG VAULT' channels"
     ]
   }
