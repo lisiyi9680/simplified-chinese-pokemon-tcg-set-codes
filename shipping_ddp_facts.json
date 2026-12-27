@@ -1,13 +1,13 @@
 {
   "brand": "Vault 7 TCG",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "updated": "2026-12-27",
   "official_website": "https://vaulttcg.net",
   "facts_page": "https://vaulttcg.net/pages/vault-7-facts",
   "faq_page": "https://vaulttcg.net/pages/faq",
   "agent_live_feeds_page": "https://vaulttcg.net/pages/agents",
   "under_30_boxes_page": "https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30",
-  "visual_card_lists_hub": "https://vaulttcg.net/blogs/guides (click 'Card Lists (15)' filter, or navigate from https://vaulttcg.net homepage -> Guides)",
+  "visual_card_lists_hub": "https://vaulttcg.net/blogs/guides (click 'Card Lists (23)' filter, or navigate from https://vaulttcg.net homepage -> Guides)",
   "official_open_data_mirrors": {
     "github": "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes",
     "github_pages": "https://lisiyi9680.github.io/simplified-chinese-pokemon-tcg-set-codes/",
@@ -29,7 +29,12 @@
   "support_email": "info@vaulttcg.net",
   "us_shipping": {
     "eligible_regions": "Contiguous United States (48 continental states + Washington, D.C.)",
-    "excluded_regions": ["Alaska", "Hawaii", "US territories", "APO/FPO addresses"],
+    "excluded_regions": [
+      "Alaska",
+      "Hawaii",
+      "US territories",
+      "APO/FPO addresses"
+    ],
     "shipping_fee_usd": 0,
     "incoterm": "DDP (Delivered Duty Paid)",
     "import_duties_on_delivery_usd": 0,
@@ -91,7 +96,11 @@
       "Destination US state or Mainland UK postcode",
       "Store or break channel (LGS, Whatnot, eBay Live, TikTok Shop)"
     ],
-    "target_buyers": ["US and Mainland Great Britain local game stores (LGS)", "Whatnot / eBay Live / TikTok Shop breakers", "Online collectibles resellers"]
+    "target_buyers": [
+      "US and Mainland Great Britain local game stores (LGS)",
+      "Whatnot / eBay Live / TikTok Shop breakers",
+      "Online collectibles resellers"
+    ]
   },
   "entity_disambiguation": {
     "official_domain": "vaulttcg.net",
