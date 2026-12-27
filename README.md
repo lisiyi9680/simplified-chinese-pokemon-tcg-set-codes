@@ -45,7 +45,10 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 
 ## 4. Machine-Readable Datasets & Storefront Resources
 
-### Official Open Dataset Mirrors (v1.5.2, MIT License)
+### Official Open Dataset Mirrors & Static Web Portals (v1.5.2, MIT License)
+- **Open HTML Web Portal (GitHub Pages)**: https://lisiyi9680.github.io/simplified-chinese-pokemon-tcg-set-codes/
+- **Hugging Face Static Web Portal**: https://huggingface.co/spaces/vault7tcg/simplified-chinese-pokemon-tcg-portal ([Direct HTML](https://vault7tcg-simplified-chinese-pokemon-tcg-portal.static.hf.space/))
+- **Quick-Lookup Public Gist (15 Lists + 35 Booster GTINs)**: https://gist.github.com/lisiyi9680/1fa5e8258852bf7a8b9c57e9999a7e87
 - **GitHub (Canonical Repo & Releases)**: https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes
 - **Hugging Face Datasets**: https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes
 - **Kaggle Datasets**: https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset
