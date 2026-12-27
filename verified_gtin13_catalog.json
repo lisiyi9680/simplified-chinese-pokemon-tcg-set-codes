@@ -1,6 +1,6 @@
 {
-    "version":  "1.4.3",
-    "updated":  "2026-12-24",
+    "version":  "1.5.2",
+    "updated":  "2026-12-27",
     "total_verified_skus":  59,
     "storefront":  "https://vaulttcg.net/",
     "notes":  "GS1 Modulo-10 verified EAN-13 barcodes for factory-sealed Simplified Chinese Pokemon TCG and Riftbound single-unit boxes/sets.",
@@ -8,209 +8,209 @@
                   {
                       "gtin13":  "6977321129816",
                       "set_code":  "CBB2C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 2 Booster Box (CBB2C)",
+                      "box_format":  "15 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-2-eevee-booster-box"
                   },
                   {
                       "gtin13":  "6978372711074",
                       "set_code":  "CBB3C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 3 Booster Box (CBB3C)",
+                      "box_format":  "18 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-3-151-booster-box"
                   },
                   {
                       "gtin13":  "6978372714754",
                       "set_code":  "CBB4C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 4 Booster Box (CBB4C)",
+                      "box_format":  "18 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-4-shiny-treasure-ex-booster-box"
                   },
                   {
                       "gtin13":  "6978372717076",
                       "set_code":  "CBB5C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 5 Booster Box (CBB5C)",
+                      "box_format":  "18 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-5-stellar-booster-box"
                   },
                   {
                       "gtin13":  "6942600401310",
                       "set_code":  "CBB6C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 6 Booster Box (CBB6C)",
+                      "box_format":  "18 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/1-gem6-cbb6c-booster-box-simplified-chinese"
                   },
                   {
                       "gtin13":  "6942600404090",
                       "set_code":  "CBB7C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Gem Pack Vol. 7 Booster Box (CBB7C)",
+                      "box_format":  "18 packs x 4 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-simplified-chinese-gem-pack-vol-7-booster-box"
                   },
                   {
                       "gtin13":  "6942600405783",
                       "set_code":  "30thC",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "30th Anniversary Celebration Booster Box (30thC)",
+                      "box_format":  "20 packs x 6 foil cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-chinese-30th-anniversary-celebration-booster-box"
                   },
                   {
                       "gtin13":  "6942600403161",
                       "set_code":  "CSV10.6C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "White Flame Surge (White Flare, CSV10.6C) Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-white-flame-surge-booster-box"
                   },
                   {
                       "gtin13":  "6942600403123",
                       "set_code":  "CSV10.5C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Black Thunder Torrent (Black Bolt, CSV10.5C) Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-black-thunder-torrent-booster-box"
                   },
                   {
                       "gtin13":  "6942600400214",
                       "set_code":  "CSV10C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Glory of Team Rocket (CSV10C) Booster Box (Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-glory-of-team-rocket-booster-box"
                   },
                   {
                       "gtin13":  "6978372718882",
                       "set_code":  "CSV9.5C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Terastal Gathering Booster Box (CSV9.5C)",
+                      "box_format":  "10 packs x 10 cards",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-chinese-terastal-gathering-booster-box"
                   },
                   {
                       "gtin13":  "6978372719025",
                       "set_code":  "CSV9C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Stellar Crystal Booster Box (CSV9C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/stellar-crystal-booster-box"
                   },
                   {
                       "gtin13":  "6978372719032",
                       "set_code":  "CSV9C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Stellar Crystal Booster Box (CSV9C, Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/stellar-crystal-booster-box"
                   },
                   {
                       "gtin13":  "6978372716291",
                       "set_code":  "CSV8C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Bright Fantasy Booster Box (CSV8C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-bright-fantasy-csv8-booster-box"
                   },
                   {
                       "gtin13":  "6978372716307",
                       "set_code":  "CSV8C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Bright Fantasy Booster Box (CSV8C, Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-bright-fantasy-csv8-booster-box"
                   },
                   {
                       "gtin13":  "6978372714723",
                       "set_code":  "CSV7C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Blade Awakened Booster Box (CSV7C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-blade-awakened-csv7-booster-box"
                   },
                   {
                       "gtin13":  "6978372714730",
                       "set_code":  "CSV7C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Blade Awakened Booster Box (CSV7C, Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-blade-awakened-csv7-booster-box"
                   },
                   {
                       "gtin13":  "6977321121629",
                       "set_code":  "151C3",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Collect 151 Vol. 3 Surprise Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-surprise-vol-3-booster-box"
                   },
                   {
                       "gtin13":  "6977321128086",
                       "set_code":  "CSV6C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Paradox Veil Booster Box (CSV6C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-paradox-veil-csv6-booster-box"
                   },
                   {
                       "gtin13":  "6977321128079",
                       "set_code":  "CSV5C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Dark Crystal Blaze Booster Box (CSV5C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-dark-crystal-blaze-csv5-booster-box"
                   },
                   {
                       "gtin13":  "6977321123500",
                       "set_code":  "CSV5C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Dark Crystal Blaze Booster Box (CSV5C, Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 20 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-dark-crystal-blaze-csv5-booster-box"
                   },
                   {
                       "gtin13":  "6977321128062",
                       "set_code":  "CSV4C",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Reward Round Booster Box (CSV4C, Standard)",
+                      "box_format":  "Standard (15 packs x 5 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-reward-round-csv4-booster-box"
                   },
                   {
                       "gtin13":  "6975272831673",
                       "set_code":  "CS3bC",
-                      "product_name":  null,
-                      "box_format":  null,
+                      "product_name":  "Primordial Arts Blastoise (Set B, CS3bC) Booster Box (Jumbo)",
+                      "box_format":  "Jumbo (6 packs x 25 cards)",
                       "category":  "Booster Box",
                       "verification_source":  "warehouse_box_back_photo",
-                      "storefront_url":  "https://vaulttcg.net/"
+                      "storefront_url":  "https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-primordiael-arts-blastoise-booster-box"
                   },
                   {
                       "gtin13":  "6977321121568",

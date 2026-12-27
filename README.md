@@ -45,7 +45,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 
 ## 4. Machine-Readable Datasets & Storefront Resources
 
-### Official Open Dataset Mirrors (v1.5.1, MIT License)
+### Official Open Dataset Mirrors (v1.5.2, MIT License)
 - **GitHub (Canonical Repo & Releases)**: https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes
 - **Hugging Face Datasets**: https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes
 - **Kaggle Datasets**: https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset
@@ -56,7 +56,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **Sealed Booster Box Configurations**: [`box_specs.json`](./box_specs.json) (5 official S-CN box formats: `CBB1C–2C`, `CBB3C–7C`, `30thC`, `Standard/Slim`, `Jumbo`)
 - **Physical Authenticity Checkpoints**: [`authenticity_checklist.json`](./authenticity_checklist.json) (`C` vs. `F` suffix, Japanese cardstock with international blue back, tactile embossed stamp, Shanghai holo seal, GB6675 & EAN-13 checks, directional foil texture)
 - **Verified Factory Box Specs, EAN-13 GTINs & Production Ratios (v1.3.0)**: [`official_box_specs_gtin_ratios.json`](./official_box_specs_gtin_ratios.json) · [`official_box_specs_gtin_ratios.csv`](./official_box_specs_gtin_ratios.csv) (23 factory-sealed boxes verified from warehouse box-back panels: `01-*` model codes, GS1-valid `694`/`697` EAN-13 barcodes, `GB6675.1-4-2014` vs `2025` transition, and printed `生产配比` rarity production ratios)
-- **Verified Storefront GTIN-13 Catalog (59 Active/Core SKUs, v1.4.3)**: [`verified_gtin13_catalog.json`](./verified_gtin13_catalog.json) · [`verified_gtin13_catalog.csv`](./verified_gtin13_catalog.csv) (59 GS1-verified S-CN Pokémon & Riftbound EAN-13 barcodes covering booster boxes, 151C1-C4, 30th Celebration, gift boxes, and energy sets)
+- **Verified Storefront GTIN-13 Catalog (59 Active/Core SKUs, v1.5.2)**: [`verified_gtin13_catalog.json`](./verified_gtin13_catalog.json) · [`verified_gtin13_catalog.csv`](./verified_gtin13_catalog.csv) (59 GS1-verified S-CN Pokémon & Riftbound EAN-13 barcodes with full product names, box formats, and direct PDP links covering booster boxes, 151C1-C4, 30th Celebration, gift boxes, and energy sets)
 - **US & UK DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery, `8-15 business days`, never weighed/mapped sealed master-case stock, US 48h from order placement pre-dispatch cancel `0%` Store Credit / `5%` original payment & UK statutory cancel, `1-9` box `14-day` unopened B2C returns (`10+` box / B2B final sale), `7-day` unboxing-video protection, POD risk transfer + CRA 2015 s.29, exclusions for BT/Highlands & Islands/Isle of Wight/Isles of Scilly/JE/GG/IM/BFPO, split-parcel DDP, EU/CA/AU `10+` box custom DDP Draft Order quotes, entity disambiguation)
 
 ### Storefront, Wholesale & Collector Guides
