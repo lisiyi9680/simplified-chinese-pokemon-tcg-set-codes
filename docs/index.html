@@ -1,0 +1,2072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simplified Chinese Pokemon TCG Open Dataset (v1.5.2): 156 Set Codes, 59 GS1 GTIN-13 Barcodes &amp; Visual Card Lists | Vault 7 TCG</title>
+  <meta name="description" content="Open v1.5.2 reference portal for Simplified Chinese Pokemon TCG: 156 sets (14,354 cards), 59 verified GS1 GTIN-13 sealed box barcodes, 15 visual card lists, and US/UK DDP storefront specs.">
+  <link rel="canonical" href="https://lisiyi9680.github.io/simplified-chinese-pokemon-tcg-set-codes/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Simplified Chinese Pokemon TCG Open Dataset (v1.5.2): 156 Set Codes, 59 GS1 GTIN-13 Barcodes & Visual Card Lists",
+  "description": "Open machine-readable reference covering 156 Simplified Chinese Pokemon TCG sets (14,354 cards), 59 GS1 Modulo-10 verified EAN-13/GTIN-13 factory-sealed booster box and gift box barcodes, 15 full visual card lists, and US and Mainland Great Britain DDP shipping rules maintained by Vault 7 TCG.",
+  "version": "1.5.2",
+  "dateModified": "2026-12-27",
+  "license": "https://opensource.org/licenses/MIT",
+  "url": "https://lisiyi9680.github.io/simplified-chinese-pokemon-tcg-set-codes/",
+  "isAccessibleForFree": true,
+  "sameAs": [
+    "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes",
+    "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes",
+    "https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset",
+    "https://vaulttcg.net/pages/agents"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "Vault 7 TCG",
+    "url": "https://vaulttcg.net"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes/raw/main/sets.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes/raw/main/sets.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes/raw/main/verified_gtin13_catalog.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes/raw/main/verified_gtin13_catalog.json"
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --bg: #FAF8F3;
+      --surface: #FFFFFF;
+      --ink: #161410;
+      --muted: #5A5346;
+      --border: #E3DAC8;
+      --gold-bg: #F4EAD0;
+      --gold-accent: #D4A017;
+      --link: #0F4C81;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 60px; }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold-accent);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.25; }
+    h2 { margin: 32px 0 12px; font-size: 1.3rem; border-bottom: 2px solid var(--gold-accent); padding-bottom: 6px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    a { color: var(--link); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 6px; }
+    .badge {
+      background: var(--gold-bg);
+      color: var(--ink);
+      border: 1px solid var(--gold-accent);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    thead th {
+      background: var(--gold-bg);
+      color: var(--ink);
+      border-bottom: 2px solid var(--gold-accent);
+      text-align: left;
+      padding: 10px 12px;
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:hover { background: #FCFBF7; }
+    code { background: #F3EFE6; padding: 2px 5px; border-radius: 4px; font-size: 0.88em; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Simplified Chinese Pokemon TCG Open Reference Portal (v1.5.2)</h1>
+      <p>Machine-readable dataset &amp; human reference directory maintained by <a href="https://vaulttcg.net">Vault 7 TCG</a> covering <strong>156 official sets (14,354 cards)</strong>, <strong>59 GS1 Modulo-10 verified GTIN-13 sealed box barcodes</strong>, and <strong>15 full visual card lists</strong>.</p>
+      <div class="badges">
+        <span class="badge">Version: 1.5.2 (2026-12-27)</span>
+        <span class="badge">156 Sets / 14,354 Cards</span>
+        <span class="badge">59 Verified GS1 GTIN-13 SKUs</span>
+        <span class="badge">Contiguous US ($0 USD) &amp; Mainland GB (£0 GBP) DDP</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Official Storefront Resources &amp; Open Data Mirrors</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Vault 7 TCG Official Storefront</h3>
+          <p><a href="https://vaulttcg.net">Vault 7 TCG Home</a></p>
+          <p><a href="https://vaulttcg.net/collections/in-stock">45 In-Stock Sealed Boxes &amp; Gift Sets</a></p>
+          <p><a href="https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30">Booster Boxes Under $30 USD</a></p>
+          <p><a href="https://vaulttcg.net/pages/wholesale">5-Box, 10-Box &amp; Case Wholesale Tiers</a></p>
+        </div>
+        <div class="card">
+          <h3>Collector Guides &amp; Verification</h3>
+          <p><a href="https://vaulttcg.net/blogs/guides">15 Static Visual Card Lists Hub</a></p>
+          <p><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list">Complete 156 Set Codes Guide</a></p>
+          <p><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide">Factory Seal &amp; Texture Authenticity Guide</a></p>
+          <p><a href="https://vaulttcg.net/pages/agents">Agentic Discovery &amp; Live Feeds Hub</a></p>
+        </div>
+        <div class="card">
+          <h3>Authoritative Dataset Mirrors</h3>
+          <p><a href="https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes">GitHub Repository (v1.5.2 MIT)</a></p>
+          <p><a href="https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes">Hugging Face Dataset Mirror</a></p>
+          <p><a href="https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset">Kaggle Dataset Mirror (Version 3)</a></p>
+          <p>Contact: <a href="mailto:info@vaulttcg.net">info@vaulttcg.net</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. 15 Static Visual Card Lists (Featured Sets)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Set Code</th>
+              <th>Set Name</th>
+              <th>Era</th>
+              <th>Cards</th>
+              <th>Release Date</th>
+              <th>Visual Card List</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><code>151C1</code></td>
+          <td>Collect 151: Journey</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>186</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-journey-151c1-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C2</code></td>
+          <td>Collect 151: Hope</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>186</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-hope-151c2-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB2C</code></td>
+          <td>Gem Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>140</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-2-cbb2c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C3</code></td>
+          <td>Collect 151: Surprise</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>188</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-surprise-151c3-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C4</code></td>
+          <td>Collect 151: Gathering</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>187</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-gathering-151c4-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB3C</code></td>
+          <td>Gem Pack Vol. 3</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>136</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-3-cbb3c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB4C</code></td>
+          <td>Gem Pack Vol. 4</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-4-cbb4c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB5C</code></td>
+          <td>Gem Pack Vol. 5</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-5-cbb5c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9.5C</code></td>
+          <td>Terastal Gathering</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>259</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/terastal-gathering-csv95c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10C</code></td>
+          <td>Glory of Team Rocket</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>287</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/glory-of-team-rocket-csv10c-card-list-guide" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB6C</code></td>
+          <td>Gem Pack Vol. 6</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-6-cbb6c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Anniversary Celebration</td>
+          <td>30th Anniversary Special</td>
+          <td>176</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/pokemon-30th-celebration-30thc-card-list-chase-cards" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.6C</code></td>
+          <td>White Flame Surge</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>174</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/white-flame-surge-csv106c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.5C</code></td>
+          <td>Black Thunder Torrent</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>175</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/black-thunder-torrent-csv105c-card-list" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB7C</code></td>
+          <td>Gem Pack Vol. 7</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Listed in Hub</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-7-guide" target="_blank" rel="noopener">Full Visual Card List</a></td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Complete 59-SKU GS1 Verified GTIN-13 Catalog</h2>
+      <p>Every SKU below passes GS1 Modulo-10 check-digit validation against physical factory-sealed box bottoms. Multi-box wholesale lots intentionally omit unit GTINs to avoid unit/case aggregation errors.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Set Code</th>
+              <th>Product Name</th>
+              <th>Box Format</th>
+              <th>GS1 GTIN-13</th>
+              <th>Category</th>
+              <th>Storefront Page</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><code>CBB2C</code></td>
+          <td>Gem Pack Vol. 2 Booster Box (CBB2C)</td>
+          <td>15 packs x 4 foil cards</td>
+          <td><code>6977321129816</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-2-eevee-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB3C</code></td>
+          <td>Gem Pack Vol. 3 Booster Box (CBB3C)</td>
+          <td>18 packs x 4 foil cards</td>
+          <td><code>6978372711074</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-3-151-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB4C</code></td>
+          <td>Gem Pack Vol. 4 Booster Box (CBB4C)</td>
+          <td>18 packs x 4 foil cards</td>
+          <td><code>6978372714754</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-4-shiny-treasure-ex-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB5C</code></td>
+          <td>Gem Pack Vol. 5 Booster Box (CBB5C)</td>
+          <td>18 packs x 4 foil cards</td>
+          <td><code>6978372717076</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-5-stellar-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB6C</code></td>
+          <td>Gem Pack Vol. 6 Booster Box (CBB6C)</td>
+          <td>18 packs x 4 foil cards</td>
+          <td><code>6942600401310</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/1-gem6-cbb6c-booster-box-simplified-chinese" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB7C</code></td>
+          <td>Gem Pack Vol. 7 Booster Box (CBB7C)</td>
+          <td>18 packs x 4 foil cards</td>
+          <td><code>6942600404090</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-simplified-chinese-gem-pack-vol-7-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Anniversary Celebration Booster Box (30thC)</td>
+          <td>20 packs x 6 foil cards</td>
+          <td><code>6942600405783</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-chinese-30th-anniversary-celebration-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.6C</code></td>
+          <td>White Flame Surge (White Flare, CSV10.6C) Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6942600403161</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-white-flame-surge-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.5C</code></td>
+          <td>Black Thunder Torrent (Black Bolt, CSV10.5C) Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6942600403123</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-black-thunder-torrent-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10C</code></td>
+          <td>Glory of Team Rocket (CSV10C) Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6942600400214</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-glory-of-team-rocket-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9.5C</code></td>
+          <td>Terastal Gathering Booster Box (CSV9.5C)</td>
+          <td>10 packs x 10 cards</td>
+          <td><code>6978372718882</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-terastal-gathering-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9C</code></td>
+          <td>Stellar Crystal Booster Box (CSV9C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6978372719025</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/stellar-crystal-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9C</code></td>
+          <td>Stellar Crystal Booster Box (CSV9C, Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6978372719032</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/stellar-crystal-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV8C</code></td>
+          <td>Bright Fantasy Booster Box (CSV8C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6978372716291</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-bright-fantasy-csv8-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV8C</code></td>
+          <td>Bright Fantasy Booster Box (CSV8C, Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6978372716307</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-bright-fantasy-csv8-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV7C</code></td>
+          <td>Blade Awakened Booster Box (CSV7C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6978372714723</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-blade-awakened-csv7-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV7C</code></td>
+          <td>Blade Awakened Booster Box (CSV7C, Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6978372714730</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-blade-awakened-csv7-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C3</code></td>
+          <td>Collect 151 Vol. 3 Surprise Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6977321121629</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-surprise-vol-3-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV6C</code></td>
+          <td>Paradox Veil Booster Box (CSV6C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321128086</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-paradox-veil-csv6-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV5C</code></td>
+          <td>Dark Crystal Blaze Booster Box (CSV5C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321128079</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-dark-crystal-blaze-csv5-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV5C</code></td>
+          <td>Dark Crystal Blaze Booster Box (CSV5C, Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6977321123500</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-dark-crystal-blaze-csv5-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV4C</code></td>
+          <td>Reward Round Booster Box (CSV4C, Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321128062</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-scarlet-violet-reward-round-csv4-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3bC</code></td>
+          <td>Primordial Arts Blastoise (Set B, CS3bC) Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 25 cards)</td>
+          <td><code>6975272831673</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-primordiael-arts-blastoise-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C1</code></td>
+          <td>Collect 151 Vol. 1 Journey Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321121568</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-journey-vol-1-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C1</code></td>
+          <td>Collect 151 Vol. 1 Journey Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6977321121605</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-journey-vol-1-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C2</code></td>
+          <td>Collect 151 Vol. 2 Hope Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321121575</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-hope-vol-2-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C2</code></td>
+          <td>Collect 151 Vol. 2 Hope Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6977321121612</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-hope-vol-2-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C3</code></td>
+          <td>Collect 151 Vol. 3 Surprise Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321121582</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-surprise-vol-3-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C4</code></td>
+          <td>Collect 151 Vol. 4 Gathering Booster Box (Standard)</td>
+          <td>Standard (15 packs x 5 cards)</td>
+          <td><code>6977321121599</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-gathering-vol-4-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>151C4</code></td>
+          <td>Collect 151 Vol. 4 Gathering Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6977321121636</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-collect-151-gathering-vol-4-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.5C</code></td>
+          <td>Black Thunder Torrent (Black Bolt, CSV10.5C) Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6942600403147</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-black-thunder-torrent-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.6C</code></td>
+          <td>White Flame Surge (White Flare, CSV10.6C) Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6942600403185</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-white-flame-surge-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3aC</code></td>
+          <td>Primordial Arts Venusaur (Set A, CS3aC) Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 25 cards)</td>
+          <td><code>6975272831666</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-primordial-arts-venusaur-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>RIFTBOUND-SFD</code></td>
+          <td>Riftbound Vol. 2 Spiritforged Simplified Chinese Booster Box (Standard)</td>
+          <td>Standard (24 packs)</td>
+          <td><code>6976645712926</code></td>
+          <td>Trading Card Game</td>
+          <td><a href="https://vaulttcg.net/products/riftbound-league-of-legends-tcg-simplified-chinese-spiritforged-vol-2-jumbo-booster-box-1" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB1C</code></td>
+          <td>Gem Pack Vol. 1 Booster Box (CBB1C)</td>
+          <td>15 packs x 4 foil cards</td>
+          <td><code>6977321124088</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-collection-vol-1-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10C</code></td>
+          <td>Glory of Team Rocket (CSV10C) Booster Box (Jumbo)</td>
+          <td>Jumbo (6 packs x 20 cards)</td>
+          <td><code>6942600400221</code></td>
+          <td>Booster Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-chinese-glory-of-team-rocket-booster-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Celebration Dream Painting Pikachu Figure Blind Box</td>
+          <td>Single Blind Box</td>
+          <td><code>6942600454095</code></td>
+          <td>Figure</td>
+          <td><a href="https://vaulttcg.net/products/30th-celebration-dream-painting-pikachu-figure-blind-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Grass)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446298</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Fire)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446304</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Water)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446311</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Lightning)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446328</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Psychic)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446335</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Fighting)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446342</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Darkness)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446359</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Set (Metal)</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600446366</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/black-white-energy-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Umbreon Card Display Set</td>
+          <td>Single Display Set</td>
+          <td><code>6975272836463</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/umbreon-card-display-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Mew Card Display Set</td>
+          <td>Single Display Set</td>
+          <td><code>6975272836494</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/mew-card-display-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB-BADGE</code></td>
+          <td>Gem Pack Badge Set</td>
+          <td>Single Collector Set</td>
+          <td><code>6942600400313</code></td>
+          <td>Collectible Accessories</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-tcg-simplified-chinese-gem-pack-badge-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>The 30th Celebration - Day &amp; Night Gift Box</td>
+          <td>Single Gift Box</td>
+          <td><code>6942600438903</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/the-30th-celebration-day-night-gift-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Anniversary Celebration Coin Set</td>
+          <td>Single Coin Set</td>
+          <td><code>6942600436626</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-chinese-30th-anniversary-celebration-themed-coin-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Celebration Espeon Deluxe Card Set</td>
+          <td>Single Deluxe Set</td>
+          <td><code>6942600405578</code></td>
+          <td>Card Set</td>
+          <td><a href="https://vaulttcg.net/products/30th-celebration-espeon-deluxe-card-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Celebration Umbreon Deluxe Card Set</td>
+          <td>Single Deluxe Set</td>
+          <td><code>6942600405585</code></td>
+          <td>Card Set</td>
+          <td><a href="https://vaulttcg.net/products/30th-celebration-umbreon-deluxe-card-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Celebration Greninja Card Display Set</td>
+          <td>Single Display Set</td>
+          <td><code>6942600438880</code></td>
+          <td>Card Set</td>
+          <td><a href="https://vaulttcg.net/products/30th-celebration-greninja-card-display-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Celebration Sylveon Card Display Set</td>
+          <td>Single Display Set</td>
+          <td><code>6942600438897</code></td>
+          <td>Card Set</td>
+          <td><a href="https://vaulttcg.net/products/30th-celebration-sylveon-card-display-set" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Poke Ball Gift Box: Pikachu Legendary Celebration</td>
+          <td>Single Gift Box</td>
+          <td><code>6975272834698</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/poke-ball-gift-box-pikachu-legendary-celebration" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Great Ball Gift Box: Pikachu Legendary Celebration</td>
+          <td>Single Gift Box</td>
+          <td><code>6975272834704</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/great-ball-gift-box-pikachu-legendary-celebration" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Dragons Return Ultra Necrozma Advanced Gift Box</td>
+          <td>Single Gift Box</td>
+          <td><code>6975272835466</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/dragon-s-return-ultra-necrozma-advanced-gift-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>CSIC</code></td>
+          <td>Trainer Collection Gift Box</td>
+          <td>Single Gift Box</td>
+          <td><code>6975272837101</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/pokemon-simplified-chinese-trainer-collection-gift-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Dragon Boat Festival 2026 Collectors Gift Box</td>
+          <td>Single Gift Box</td>
+          <td><code>6942600404076</code></td>
+          <td>Collection Box</td>
+          <td><a href="https://vaulttcg.net/products/dragon-boat-festival-2026-collector-s-gift-box" target="_blank" rel="noopener">View on Vault 7 TCG</a></td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Complete 156-Set Master Directory</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Set Code</th>
+              <th>English Name</th>
+              <th>Era</th>
+              <th>Card Count</th>
+              <th>Release Date</th>
+              <th>Reference Link</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr>
+          <td><code>CSM1aC</code></td>
+          <td>Storming Emergence: Set A (Charizard)</td>
+          <td>Sun &amp; Moon</td>
+          <td>211</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM1bC</code></td>
+          <td>Storming Emergence: Set B (Rayquaza)</td>
+          <td>Sun &amp; Moon</td>
+          <td>204</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM1cC</code></td>
+          <td>Storming Emergence: Set C (Gardevoir)</td>
+          <td>Sun &amp; Moon</td>
+          <td>212</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM1.5C</code></td>
+          <td>Battle Elite</td>
+          <td>Sun &amp; Moon</td>
+          <td>88</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2aC</code></td>
+          <td>Shining Synergy: Set A</td>
+          <td>Sun &amp; Moon</td>
+          <td>194</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2bC</code></td>
+          <td>Shining Synergy: Set B</td>
+          <td>Sun &amp; Moon</td>
+          <td>193</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2cC</code></td>
+          <td>Shining Synergy: Set C</td>
+          <td>Sun &amp; Moon</td>
+          <td>192</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2.5C</code></td>
+          <td>Striking Competition</td>
+          <td>Sun &amp; Moon</td>
+          <td>99</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS1bC</code></td>
+          <td>Dynamax Clash: Set B (Yan / Charizard)</td>
+          <td>Sword &amp; Shield</td>
+          <td>199</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS1aC</code></td>
+          <td>Dynamax Clash: Set A (Lei / Pikachu)</td>
+          <td>Sword &amp; Shield</td>
+          <td>217</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS1.5C</code></td>
+          <td>Dynamax Tactics</td>
+          <td>Sword &amp; Shield</td>
+          <td>96</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS2bC</code></td>
+          <td>Vivid Portrayals: Set B (Indigo)</td>
+          <td>Sword &amp; Shield</td>
+          <td>143</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS2aC</code></td>
+          <td>Vivid Portrayals: Set A (Dawn)</td>
+          <td>Sword &amp; Shield</td>
+          <td>143</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS2.5C</code></td>
+          <td>Brilliant Counterattack</td>
+          <td>Sword &amp; Shield</td>
+          <td>79</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3bC</code></td>
+          <td>Primordial Arts: Set B (Torrent)</td>
+          <td>Sword &amp; Shield</td>
+          <td>179</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3aC</code></td>
+          <td>Primordial Arts: Set A (Overgrow)</td>
+          <td>Sword &amp; Shield</td>
+          <td>184</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3.5C</code></td>
+          <td>Scorching Skies</td>
+          <td>Sword &amp; Shield</td>
+          <td>90</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS4bC</code></td>
+          <td>Nine Colors Gathering: Set B (Origin)</td>
+          <td>Sword &amp; Shield</td>
+          <td>177</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS4aC</code></td>
+          <td>Nine Colors Gathering: Set A (Friends)</td>
+          <td>Sword &amp; Shield</td>
+          <td>184</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS4.5C</code></td>
+          <td>Final Flame Dance</td>
+          <td>Sword &amp; Shield</td>
+          <td>83</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS5bC</code></td>
+          <td>Brave Stars: Set B (Courage)</td>
+          <td>Sword &amp; Shield</td>
+          <td>178</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS5aC</code></td>
+          <td>Brave Stars: Set A (Charm)</td>
+          <td>Sword &amp; Shield</td>
+          <td>176</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS5.5C</code></td>
+          <td>Shadow of Glory</td>
+          <td>Sword &amp; Shield</td>
+          <td>89</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS6bC</code></td>
+          <td>Shadow of the Blue Sea: Set B (Pursuit)</td>
+          <td>Sword &amp; Shield</td>
+          <td>172</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS6aC</code></td>
+          <td>Shadow of the Blue Sea: Set A (Roar)</td>
+          <td>Sword &amp; Shield</td>
+          <td>169</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS6.5C</code></td>
+          <td>Victory Star Guide</td>
+          <td>Sword &amp; Shield</td>
+          <td>96</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB1C</code></td>
+          <td>Gem Pack Vol. 1</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>115</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV1C</code></td>
+          <td>Eternal Beginnings</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>167</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C1</code></td>
+          <td>Collect 151: Journey</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>186</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-journey-151c1-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV2C</code></td>
+          <td>Miracle Journey</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>163</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C2</code></td>
+          <td>Collect 151: Hope</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>186</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-hope-151c2-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB2C</code></td>
+          <td>Gem Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>140</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-2-cbb2c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV3C</code></td>
+          <td>Fearless Terastal</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>165</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C3</code></td>
+          <td>Collect 151: Surprise</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>188</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-surprise-151c3-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C4</code></td>
+          <td>Collect 151: Gathering</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>187</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/collect-151-gathering-151c4-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV4C</code></td>
+          <td>Reward Round</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>165</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV5C</code></td>
+          <td>Dark Crystal Blaze</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>164</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB3C</code></td>
+          <td>Gem Pack Vol. 3</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>136</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-3-cbb3c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV6C</code></td>
+          <td>Paradox Veil</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>163</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV7C</code></td>
+          <td>Blade Awakened</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>259</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB4C</code></td>
+          <td>Gem Pack Vol. 4</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-4-cbb4c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV8C</code></td>
+          <td>Bright Fantasy</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>264</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB5C</code></td>
+          <td>Gem Pack Vol. 5</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-5-cbb5c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9C</code></td>
+          <td>Stellar Crystal</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>266</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9.5C</code></td>
+          <td>Terastal Gathering</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>259</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/terastal-gathering-csv95c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10C</code></td>
+          <td>Glory of Team Rocket</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>287</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/glory-of-team-rocket-csv10c-card-list-guide" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB6C</code></td>
+          <td>Gem Pack Vol. 6</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-6-cbb6c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>30thC</code></td>
+          <td>30th Anniversary Celebration</td>
+          <td>30th Anniversary Special</td>
+          <td>176</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/pokemon-30th-celebration-30thc-card-list-chase-cards" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.6C</code></td>
+          <td>White Flame Surge</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>174</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/white-flame-surge-csv106c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV10.5C</code></td>
+          <td>Black Thunder Torrent</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>175</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/black-thunder-torrent-csv105c-card-list" target="_blank" rel="noopener">Visual Card List</a></td>
+        </tr>
+        <tr>
+          <td><code>CBB7C</code></td>
+          <td>Gem Pack Vol. 7</td>
+          <td>Scarlet &amp; Violet (Exclusive)</td>
+          <td>196</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/gem-pack-vol-7-guide" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>30th-P</code></td>
+          <td>30th Anniversary Gift Box Promos</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>45</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>SV-P</code></td>
+          <td>Scarlet &amp; Violet Gift Box Promos</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>496</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>S-P</code></td>
+          <td>Sword &amp; Shield Gift Box Promos</td>
+          <td>Sword &amp; Shield</td>
+          <td>225</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>GIFT-CN</code></td>
+          <td>Vault 7 Gift Box Exclusives</td>
+          <td>Sword &amp; Shield</td>
+          <td>74</td>
+          <td>Archive</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>151C</code></td>
+          <td>Collect 151 Figure &amp; Display Subset</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>185</td>
+          <td>2026-08-07</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>30thDC</code></td>
+          <td>30th Anniversary Deluxe Deck Set</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>45</td>
+          <td>2026-09-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS0LC</code></td>
+          <td>Pikachu &amp; Eevee Quicksand Display Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>4</td>
+          <td>2024-12-06</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS1DC</code></td>
+          <td>Sword &amp; Shield Starter Deck V</td>
+          <td>Sword &amp; Shield</td>
+          <td>230</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS2.1C</code></td>
+          <td>Meowth's Trick Theme Pack</td>
+          <td>Sword &amp; Shield</td>
+          <td>10</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS2DaC</code></td>
+          <td>Pokemon TCG Family Box Set</td>
+          <td>Sword &amp; Shield</td>
+          <td>59</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS3DC</code></td>
+          <td>Primal Clash V Starter Deck</td>
+          <td>Sword &amp; Shield</td>
+          <td>183</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS4.1C</code></td>
+          <td>Radiant Energy Binder &amp; Sleeve Gift Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>23</td>
+          <td>2024-05-31</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS4DaC</code></td>
+          <td>Start Deck 100 &amp; V Starter Decks</td>
+          <td>Sword &amp; Shield</td>
+          <td>441</td>
+          <td>2024-06-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS5.1C</code></td>
+          <td>Radiant Energy Theme Pack Vol. 2</td>
+          <td>Sword &amp; Shield</td>
+          <td>23</td>
+          <td>2024-07-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS5DC</code></td>
+          <td>Aquatic Ecosystem &amp; V Starter Decks</td>
+          <td>Sword &amp; Shield</td>
+          <td>163</td>
+          <td>2026-04-24</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CS6.1C</code></td>
+          <td>Radiant Energy Theme Pack Vol. 3</td>
+          <td>Sword &amp; Shield</td>
+          <td>24</td>
+          <td>2024-09-20</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSAC</code></td>
+          <td>Dynamax Clash Deck Builder Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>24</td>
+          <td>2023-05-19</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSBC</code></td>
+          <td>Primal Clash Verdant Deck Builder Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>19</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSCC</code></td>
+          <td>Primal Clash Fierce Deck Builder Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>19</td>
+          <td>2023-11-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSDC</code></td>
+          <td>Poke Ball / Great Ball Pikachu Celebration Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>25</td>
+          <td>2023-12-08</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSEC</code></td>
+          <td>Mewtwo V-UNION Special Collection</td>
+          <td>Sword &amp; Shield</td>
+          <td>4</td>
+          <td>2024-01-19</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSEC1</code></td>
+          <td>Greninja V-UNION Special Collection</td>
+          <td>Sword &amp; Shield</td>
+          <td>4</td>
+          <td>2024-01-19</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSEC2</code></td>
+          <td>Zacian V-UNION Special Collection</td>
+          <td>Sword &amp; Shield</td>
+          <td>4</td>
+          <td>2024-01-19</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSEC4</code></td>
+          <td>Morpeko V-UNION Special Collection</td>
+          <td>Sword &amp; Shield</td>
+          <td>8</td>
+          <td>2024-01-19</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSFC4</code></td>
+          <td>Dragon's Return Art Sleeve Gift Boxes</td>
+          <td>Sword &amp; Shield</td>
+          <td>26</td>
+          <td>2024-06-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSGC</code></td>
+          <td>Pokemon Display Case Gift Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>8</td>
+          <td>2024-03-01</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSHC</code></td>
+          <td>Jolteon Premium Evolution Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>3</td>
+          <td>2024-04-26</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSHC1</code></td>
+          <td>Flareon Premium Evolution Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>3</td>
+          <td>2024-04-26</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSHC2</code></td>
+          <td>Vaporeon Premium Evolution Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>3</td>
+          <td>2024-04-26</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSIC</code></td>
+          <td>Trainer's Collection Gift Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>8</td>
+          <td>2024-05-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSJC</code></td>
+          <td>Ultra Ball Art Illustration Box (Jing)</td>
+          <td>Sword &amp; Shield</td>
+          <td>16</td>
+          <td>2024-06-28</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM1DC</code></td>
+          <td>Sun &amp; Moon Battle Party Starter Decks</td>
+          <td>Sun &amp; Moon</td>
+          <td>345</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2.1C</code></td>
+          <td>Radiant Gold Energy Gift Box</td>
+          <td>Sun &amp; Moon</td>
+          <td>54</td>
+          <td>2023-09-09</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSM2DC</code></td>
+          <td>Tag Team GX Starter Decks</td>
+          <td>Sun &amp; Moon</td>
+          <td>357</td>
+          <td>2023-01-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMAC</code></td>
+          <td>Arceus &amp; Dialga &amp; Palkia GX Deck Box</td>
+          <td>Sun &amp; Moon</td>
+          <td>28</td>
+          <td>2023-03-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMC</code></td>
+          <td>Sun &amp; Moon Card Display Gift Box</td>
+          <td>Sun &amp; Moon</td>
+          <td>13</td>
+          <td>2024-06-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMJC</code></td>
+          <td>Poke Ball Box: Shining Pokemon</td>
+          <td>Sun &amp; Moon</td>
+          <td>15</td>
+          <td>2023-03-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMLC</code></td>
+          <td>Lillie's Support Exclusive Gift Box</td>
+          <td>Sun &amp; Moon</td>
+          <td>5</td>
+          <td>2022-11-11</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPaC</code></td>
+          <td>Battle Party Set: Grass</td>
+          <td>Sun &amp; Moon</td>
+          <td>24</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPbC</code></td>
+          <td>Battle Party Set: Fire</td>
+          <td>Sun &amp; Moon</td>
+          <td>26</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPcC</code></td>
+          <td>Battle Party Set: Water</td>
+          <td>Sun &amp; Moon</td>
+          <td>26</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPdC</code></td>
+          <td>Battle Party Set: Lightning</td>
+          <td>Sun &amp; Moon</td>
+          <td>22</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPeC</code></td>
+          <td>Battle Party Set: Psychic</td>
+          <td>Sun &amp; Moon</td>
+          <td>22</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPfC</code></td>
+          <td>Battle Party Set: Fighting</td>
+          <td>Sun &amp; Moon</td>
+          <td>25</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPgC</code></td>
+          <td>Battle Party Set: Darkness</td>
+          <td>Sun &amp; Moon</td>
+          <td>25</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPhC</code></td>
+          <td>Battle Party Set: Metal</td>
+          <td>Sun &amp; Moon</td>
+          <td>25</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPiC</code></td>
+          <td>Battle Party Reward Pack</td>
+          <td>Sun &amp; Moon</td>
+          <td>48</td>
+          <td>2023-04-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPjC</code></td>
+          <td>Battle Party Mod Pack: Grass</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPkC</code></td>
+          <td>Battle Party Mod Pack: Fire</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPlC</code></td>
+          <td>Battle Party Mod Pack: Water</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPmC</code></td>
+          <td>Battle Party Mod Pack: Lightning</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPnC</code></td>
+          <td>Battle Party Mod Pack: Psychic</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPoC</code></td>
+          <td>Battle Party Mod Pack: Fighting</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPpC</code></td>
+          <td>Battle Party Mod Pack: Darkness</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMPqC</code></td>
+          <td>Battle Party Mod Pack: Metal</td>
+          <td>Sun &amp; Moon</td>
+          <td>10</td>
+          <td>2023-12-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSMYC</code></td>
+          <td>Eevee GX Gift Box Set</td>
+          <td>Sun &amp; Moon</td>
+          <td>8</td>
+          <td>2023-01-06</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSNC</code></td>
+          <td>Brilliant Stars Deck Builder Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>24</td>
+          <td>2024-06-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSOC</code></td>
+          <td>Fusion Strike Deck Builder Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>19</td>
+          <td>2024-07-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSUC</code></td>
+          <td>Sword &amp; Shield Display Gift Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>13</td>
+          <td>2024-10-26</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSV9.5C_Coin</code></td>
+          <td>Eevee Coin Gift Set</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>9</td>
+          <td>2026-06-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE1C1</code></td>
+          <td>Battle Party: Shared Dream (Set 1)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>127</td>
+          <td>2025-04-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE1C2</code></td>
+          <td>Battle Party: Shared Dream (Set 2)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>51</td>
+          <td>2025-04-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE1pC</code></td>
+          <td>Battle Party: Shared Dream Reward Pack Vol. 1</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>12</td>
+          <td>2025-02-28</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE1pC2</code></td>
+          <td>Battle Party: Shared Dream Reward Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>12</td>
+          <td>2025-04-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE2C1</code></td>
+          <td>Battle Party: Shining Dream (Set 1)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>112</td>
+          <td>2025-10-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE2C2</code></td>
+          <td>Battle Party: Shining Dream (Set 2)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>98</td>
+          <td>2025-10-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE2pC</code></td>
+          <td>Battle Party: Shining Dream Reward Pack Vol. 1</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>12</td>
+          <td>2025-07-18</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVE2pC2</code></td>
+          <td>Battle Party: Shining Dream Reward Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>12</td>
+          <td>2025-10-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH1C</code></td>
+          <td>Happy Combo Deck Set Vol. 1</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>67</td>
+          <td>2025-05-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH1aC</code></td>
+          <td>Happy Combo Mod Pack Vol. 1</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2025-01-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH1pC</code></td>
+          <td>Happy Combo Reward Pack Vol. 1</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>14</td>
+          <td>2025-05-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH2C</code></td>
+          <td>Happy Combo Deck Set Vol. 2</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>62</td>
+          <td>2025-05-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH2aC</code></td>
+          <td>Happy Combo Mod Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2025-05-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH2pC</code></td>
+          <td>Happy Combo Reward Pack Vol. 2</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>6</td>
+          <td>2025-05-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH3C</code></td>
+          <td>Happy Combo Deck Set Vol. 3</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>68</td>
+          <td>2025-09-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH3aC</code></td>
+          <td>Happy Combo Mod Pack Vol. 3</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2025-09-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH3pC</code></td>
+          <td>Happy Combo Reward Pack Vol. 3</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>6</td>
+          <td>2025-09-12</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH4C</code></td>
+          <td>Happy Combo Deck Set Vol. 4</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>65</td>
+          <td>2026-04-10</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH4aC</code></td>
+          <td>Happy Combo Mod Pack Vol. 4</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2026-04-10</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH4eC</code></td>
+          <td>Happy Combo Booster Vol. 4</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>49</td>
+          <td>2026-04-10</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH4pC</code></td>
+          <td>Happy Combo Reward Pack Vol. 4</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>14</td>
+          <td>2026-04-10</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH5C</code></td>
+          <td>Happy Combo Deck Set Vol. 5</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>64</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH5aC</code></td>
+          <td>Happy Combo Mod Pack Vol. 5</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH5eC</code></td>
+          <td>Happy Combo Booster Vol. 5</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>49</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH5pC</code></td>
+          <td>Happy Combo Reward Pack Vol. 5</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>6</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH6C</code></td>
+          <td>Happy Combo: Trainer's Pokemon Deck Set</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>59</td>
+          <td>2026-10-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH6aC</code></td>
+          <td>Happy Combo: Trainer's Pokemon Mod Pack</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>23</td>
+          <td>2026-10-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH6eC</code></td>
+          <td>Happy Combo: Trainer's Pokemon Booster</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>49</td>
+          <td>2026-10-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVH6pC</code></td>
+          <td>Happy Combo: Trainer's Pokemon Reward Pack</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>14</td>
+          <td>2026-10-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVL1C</code></td>
+          <td>Departure Theme Pack</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>141</td>
+          <td>2025-06-13</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVL2C</code></td>
+          <td>Journey Theme Pack</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>139</td>
+          <td>2025-11-07</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM1aC</code></td>
+          <td>Master Tactics Deck: Charizard ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>33</td>
+          <td>2026-01-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM1bC</code></td>
+          <td>Master Tactics Deck: Gardevoir ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>33</td>
+          <td>2026-01-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM1cC</code></td>
+          <td>Master Tactics Deck: Miraidon ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>28</td>
+          <td>2026-01-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM2aC</code></td>
+          <td>Master Tactics Deck: Raging Bolt ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>31</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM2bC</code></td>
+          <td>Master Tactics Deck: Dragapult ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>34</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVM2cC</code></td>
+          <td>Master Tactics Deck: Gholdengo ex</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>32</td>
+          <td>2026-07-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVNC</code></td>
+          <td>Kitakami Theme Pack (5-Card)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>44</td>
+          <td>2026-05-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSVSC</code></td>
+          <td>Pokemon Battle Academy (S-CN)</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>74</td>
+          <td>2026-01-16</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSXC</code></td>
+          <td>Giratina VSTAR Deck Builder Gift Box</td>
+          <td>Sword &amp; Shield</td>
+          <td>20</td>
+          <td>2024-12-21</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSYC</code></td>
+          <td>Level Ball Art Illustration Box (Ju)</td>
+          <td>Sword &amp; Shield</td>
+          <td>16</td>
+          <td>2024-12-06</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>CSZC</code></td>
+          <td>Ditto's Box Collector Gift Set</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>68</td>
+          <td>2024-11-15</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMO21</code></td>
+          <td>Scarlet &amp; Violet Special Promos</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>1</td>
+          <td>2025-01-17</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>PROMOENG</code></td>
+          <td>Black &amp; White Energy Theme Pack</td>
+          <td>Scarlet &amp; Violet</td>
+          <td>8</td>
+          <td>2026-11-06</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+        <tr>
+          <td><code>SM-P</code></td>
+          <td>Sun &amp; Moon Event &amp; Championship Promos</td>
+          <td>Sun &amp; Moon</td>
+          <td>53</td>
+          <td>2023-04-30</td>
+          <td><a href="https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list" target="_blank" rel="noopener">Set Codes Master List</a></td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Published under the MIT License by <a href="https://vaulttcg.net">Vault 7 TCG</a>. Unopened factory-sealed Simplified Chinese Pokemon TCG boxes with international blue card backs; never weighed, mapped, or searched. Contiguous US 48+D.C. ($0 USD DDP) and Mainland Great Britain (£0 GBP DDP, England/Wales/Scotland excluding Highlands, Islands &amp; NI).</p>
+    </footer>
+  </div>
+</body>
+</html>
