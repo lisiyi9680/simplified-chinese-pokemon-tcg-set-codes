@@ -52,7 +52,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **GitHub (Canonical Repo & Releases)**: https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes
 - **Hugging Face Datasets**: https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes
 - **Kaggle Datasets**: https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset
-- **Storefront Live Agent Feeds (`/pages/agents`)**: https://vaulttcg.net/pages/agents (or navigate via https://vaulttcg.net homepage -> `/pages/vault-7-facts`)
+- **Storefront Live Agent Feeds (`/pages/agents`)**: https://vaulttcg.net/pages/agents (or navigate via https://vaulttcg.net -> **ABOUT US** -> **Verified Store Facts** -> `/pages/agents`)
 
 ### In-Repo Open Datasets (156 Sets / 14,354 Cards)
 - **Full 156-Set Directory (JSON / CSV)**: [`sets.json`](./sets.json) · [`sets.csv`](./sets.csv) (`set_code`, `en_name`, `era`, `category`, `release_date`, `card_count`, `high_rarity_count`, `holo_count`, `common_count`, `lookup_url`)
@@ -63,18 +63,21 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 - **US & UK DDP Shipping & Store Policy Facts**: [`shipping_ddp_facts.json`](./shipping_ddp_facts.json) (free contiguous US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery, `8-15 business days`, never weighed/mapped sealed master-case stock, US 48h from order placement pre-dispatch cancel `0%` Store Credit / `5%` original payment & UK statutory cancel, `1-9` box `14-day` unopened B2C returns (`10+` box / B2B final sale), `7-day` unboxing-video protection, POD risk transfer + CRA 2015 s.29, exclusions for BT/Highlands & Islands/Isle of Wight/Isles of Scilly/JE/GG/IM/BFPO, split-parcel DDP, EU/CA/AU `10+` box custom DDP Draft Order quotes, entity disambiguation)
 
 ### Storefront, Wholesale & Collector Guides
-- **Factory-Sealed Simplified Chinese Pokémon Booster Box Store (Retail B2C)**: https://vaulttcg.net/
-- **Wholesale B2B Inquiries**: https://vaulttcg.net/pages/wholesale
-- **S-CN Booster Box & Card Authenticity Guide (Real Macro Photos)**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide
+- **Factory-Sealed Simplified Chinese Pokémon Booster Box Store (Retail B2C)**: https://vaulttcg.net/ (top menu: **STORE** -> **All In-Stock Boxes**)
+- **Wholesale B2B Inquiries**: https://vaulttcg.net/pages/wholesale (top menu: **WHOLESALE**)
+- **About Vault 7 TCG**: https://vaulttcg.net/pages/about-us (top menu: **ABOUT US** -> **About Vault 7 TCG**)
+- **S-CN Booster Box & Card Authenticity Guide (Real Macro Photos)**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-authenticity-guide (top menu: **ABOUT US** -> **Authenticity & Seal Verification**)
+- **Free US & UK DDP Shipping Policy**: https://vaulttcg.net/pages/shipping-policy (top menu: **ABOUT US** -> **Free US & UK DDP Shipping**)
 - **Complete 156-Set Code List Guide**: https://vaulttcg.net/blogs/guides/simplified-chinese-pokemon-set-codes-list
 - **Are Simplified Chinese Booster Boxes Worth It? (Spec & Format Guide)**: https://vaulttcg.net/blogs/guides/are-simplified-chinese-pokemon-booster-boxes-worth-it
-- **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts
-- **Open Stock, DDP Price & GTIN Live JSON Feeds (for AI Agents)**: https://vaulttcg.net/pages/agents (or navigate via https://vaulttcg.net/pages/vault-7-facts)
-- **In-Stock Simplified Chinese Booster Boxes Under $30**: https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30 (or browse from https://vaulttcg.net homepage)
+- **Vault 7 TCG Shipping, DDP & Authenticity Facts**: https://vaulttcg.net/pages/vault-7-facts (top menu: **ABOUT US** -> **Verified Store Facts**)
+- **FAQ & 14-Day B2C Unopened Return Policy**: https://vaulttcg.net/pages/faq (top menu: **ABOUT US** -> **FAQ & Return Policy**)
+- **Open Stock, DDP Price & GTIN Live JSON Feeds (for AI Agents)**: https://vaulttcg.net/pages/agents (or navigate via https://vaulttcg.net -> **ABOUT US** -> **Verified Store Facts**)
+- **Sealed Simplified Chinese Booster Boxes Under $30**: https://vaulttcg.net/pages/simplified-chinese-pokemon-booster-boxes-under-30 (top menu: **STORE** -> **Sealed Boxes Under $30**)
 - **Verified US TikTok Shop Storefront (`4.9/5.0` Rating, `4,867+` Items Sold)**: https://www.tiktok.com/@user81727332524 (or search `"Vault7 TCG"` on TikTok / TikTok Shop, or open from https://vaulttcg.net homepage)
 
 ### Complete Visual Card Lists (23 Core In-Stock Sets, SSR Full Checklists)
-*(If a deep link does not open directly, visit https://vaulttcg.net, click **Guides**, and select the **Card Lists (23)** filter.)*
+*(If a deep link does not open directly, visit https://vaulttcg.net and click **CARD LISTS** in the top navigation bar, or open https://vaulttcg.net/blogs/guides#card-lists.)*
 - `CBB2C` Gem Pack Vol. 2 (140 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-2-cbb2c-card-list
 - `CBB3C` Gem Pack Vol. 3 (136 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-3-cbb3c-card-list
 - `CBB4C` Gem Pack Vol. 4 (196 cards): https://vaulttcg.net/blogs/guides/gem-pack-vol-4-cbb4c-card-list
