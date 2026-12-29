@@ -96,6 +96,30 @@
     "claim_requirement": "Photos plus a continuous, unedited unboxing video emailed to info@vaulttcg.net within 7 days of delivery for fast-track replacement or refund without international return shipping.",
     "delivery_risk_and_pod_policy": "Vault 7 TCG covers carrier-confirmed in-transit loss or misdelivery prior to delivery; risk transfers to the buyer upon verified carrier Proof of Delivery (GPS, photo, or signature), with UK Consumer Rights Act 2015 Section 29 statutory rights preserved."
   },
+  "storefront_self_serve_tiers": [
+    "1-box",
+    "3-box",
+    "5-box"
+  ],
+  "b2b_mix_and_match_wholesale": {
+    "tiers": [
+      "10+ mixed boxes",
+      "20+ mixed boxes"
+    ],
+    "mix_and_match_rule": "Full Mix & Match freedom across all in-stock Simplified Chinese Pokemon booster boxes, Gem Packs, and gift sets in one shipment with zero single-set (per-SKU) minimum to reach the 10-box or 20-box tier.",
+    "indicative_starting_anchor_sku": "Gem Pack Vol. 6 (CBB6C, 18-pack all-foil booster box)",
+    "tier_10_to_19_mixed_boxes_indicative": "~$24.80 USD/box (~$1.38 USD/pack)",
+    "tier_20_plus_mixed_boxes_indicative": "~$22.80 USD/box (~$1.27 USD/pack)",
+    "ddp_included_regions": [
+      "Contiguous United States ($0 USD import duties/tariffs)",
+      "Mainland United Kingdom / Great Britain (£0 GBP import duties/VAT)"
+    ],
+    "quote_terms": "Indicative starting rates only; all wholesale pricing is subject to a live 5-day quote and current in-stock availability. Other sets and gift boxes are quoted on the 27-SKU wholesale sheet.",
+    "wholesale_inquiry_channels": [
+      "mailto:info@vaulttcg.net",
+      "https://vaulttcg.net/pages/wholesale"
+    ]
+  },
   "wholesale_b2b": {
     "url": "https://vaulttcg.net/pages/wholesale",
     "inquiry_email": "info@vaulttcg.net",
@@ -103,19 +127,16 @@
       "Contiguous United States (USD DDP, $0 shipping & $0 import duties)",
       "Mainland Great Britain (GBP DDP at live 0% FX markup, £0 shipping & £0 duties/UK VAT)"
     ],
-    "international_custom_ddp": "Buyers outside the Contiguous US and Mainland Great Britain (such as EU, Canada, and Australia) ordering 10+ boxes ($300+ USD) can email info@vaulttcg.net for a custom DDP Shopify Draft Order invoice.",
     "no_strict_moq": true,
     "tiers": [
-      "1 Box self-serve",
-      "3 Boxes self-serve",
-      "5 Boxes self-serve",
-      "10+ / 20+ Mix-and-Match wholesale & Master Case custom quote via info@vaulttcg.net"
+      "1-box, 3-box, and 5-box self-serve retail checkout on vaulttcg.net",
+      "10+ mixed boxes and 20+ mixed boxes full Mix & Match DDP wholesale across any in-stock booster boxes, Gem Packs, and gift sets with zero single-set minimum (live 5-day quote via info@vaulttcg.net)"
     ],
-    "per_pack_benchmark": "Self-serve 5-box Gem Pack DDP tiers reach $1.44 USD/pack on CBB6C ($26.09/box, $130.45 total) and $1.55 USD/pack on CBB4C ($27.99/box); 10+ and 20+ box mix-and-match wholesale allocations receive custom quotes via /pages/wholesale or info@vaulttcg.net (Mainland Great Britain buyers checkout in live GBP with 0% FX markup).",
+    "per_pack_benchmark": "Self-serve 5-box retail checkout reaches $26.09 USD/box ($1.44 USD/pack) on 18-pack all-foil Gem Pack Vol. 6 (CBB6C); indicative B2B Mix & Match DDP wholesale on Gem Pack Vol. 6 starts around $24.80 USD/box ($1.38 USD/pack) at 10+ mixed boxes and around $22.80 USD/box ($1.27 USD/pack) at 20+ mixed boxes for the Contiguous US and Mainland Great Britain (subject to a live 5-day quote and current in-stock availability).",
     "packing_verification": "Pre-dispatch packing photos/videos matched to tracking numbers within 1-3 business days; initial wholesale orders settle via secure Shopify Order Invoices.",
     "recommended_inquiry_fields": [
-      "Set codes (e.g. CBB6C, CBB7C, CSV8C, 30thC)",
-      "Box or master-case quantity",
+      "Target set codes (e.g. CBB6C, CSV8C, CSV9.5C)",
+      "Total mixed-box quantity (10+ or 20+ boxes)",
       "Destination US state or Mainland UK postcode",
       "Store or break channel (LGS, Whatnot, eBay Live, TikTok Shop)"
     ],
