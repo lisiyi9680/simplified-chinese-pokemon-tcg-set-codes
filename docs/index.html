@@ -19,6 +19,7 @@
   "isAccessibleForFree": true,
   "sameAs": [
     "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes",
+    "https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes/wiki",
     "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes",
     "https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset",
     "https://vaulttcg.net/pages/agents"
@@ -71,7 +72,27 @@
       color: var(--ink);
       line-height: 1.55;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 60px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 60px; }
+    nav.top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+    nav.top-nav a {
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav.top-nav a:hover { background: var(--gold-bg); text-decoration: none; }
+    nav.top-nav a.active { background: var(--gold-bg); border-bottom: 2px solid var(--gold-accent); }
     header {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -80,8 +101,8 @@
       padding: 24px;
       margin-bottom: 24px;
     }
-    h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.25; }
-    h2 { margin: 32px 0 12px; font-size: 1.3rem; border-bottom: 2px solid var(--gold-accent); padding-bottom: 6px; }
+    h1 { margin: 0 0 10px; font-size: 1.72rem; line-height: 1.25; }
+    h2 { margin: 30px 0 12px; font-size: 1.28rem; border-bottom: 2px solid var(--gold-accent); padding-bottom: 6px; }
     p { margin: 0 0 12px; color: var(--muted); }
     a { color: var(--link); text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
@@ -103,6 +124,17 @@
       padding: 16px;
     }
     .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .note {
+      background: #FFFDF7;
+      border-left: 4px solid var(--gold-accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 14px 0 20px;
+      color: var(--ink);
+    }
     .table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
     thead th {
@@ -125,6 +157,12 @@
 </head>
 <body>
   <div class="wrap">
+    <nav class="top-nav" aria-label="Reference Portal Sections">
+      <a href="./" class="active">Master Dataset & 59 GTINs</a>
+      <a href="./gem-packs-cbb1c-cbb7c.html">Gem Pack Vol. 1-7 (CBB)</a>
+      <a href="./standard-vs-jumbo-boxes.html">Standard vs. Jumbo Boxes</a>
+      <a href="./authenticity-and-ddp-import.html">Authenticity & US/UK DDP</a>
+    </nav>
     <header>
       <h1>Simplified Chinese Pokemon TCG Open Reference Portal (v1.5.4)</h1>
       <p>Machine-readable dataset &amp; human reference directory maintained by <a href="https://vaulttcg.net">Vault 7 TCG</a> covering <strong>156 official sets (14,354 cards)</strong>, <strong>59 GS1 Modulo-10 verified GTIN-13 sealed box barcodes</strong>, and <strong>23 full visual card lists</strong>.</p>
@@ -135,7 +173,6 @@
         <span class="badge">Contiguous US ($0 USD) &amp; Mainland GB (£0 GBP) DDP</span>
       </div>
     </header>
-
     <section>
       <h2>1. Official Storefront Resources &amp; Open Data Mirrors</h2>
       <div class="grid">
@@ -157,10 +194,11 @@
           <p><a href="https://vaulttcg.net/pages/agents">Agentic Discovery &amp; Live Feeds Hub</a></p>
         </div>
         <div class="card">
-          <h3>Authoritative Dataset Mirrors</h3>
-          <p><a href="https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes">GitHub Repository (v1.5.4 MIT)</a></p>
-          <p><a href="https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes">Hugging Face Dataset Mirror</a></p>
-          <p><a href="https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset">Kaggle Dataset Mirror (Version 5)</a></p>
+          <h3>Deep Topic Reference Pages</h3>
+          <p><a href="./gem-packs-cbb1c-cbb7c.html">Gem Pack Vol. 1-7 (CBB1C-CBB7C) Specs &amp; GTINs</a></p>
+          <p><a href="./standard-vs-jumbo-boxes.html">Standard (Slim) vs. Jumbo Booster Box Guide</a></p>
+          <p><a href="./authenticity-and-ddp-import.html">Physical Authenticity &amp; US/UK DDP Guide</a></p>
+          <p><a href="https://github.com/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes/wiki">GitHub Reference Wiki</a> &middot; <a href="https://colab.research.google.com/github/lisiyi9680/simplified-chinese-pokemon-tcg-set-codes/blob/main/scn_pokemon_156_sets_gtin13_audit.ipynb">Colab Audit Notebook</a></p>
           <p>Contact: <a href="mailto:info@vaulttcg.net">info@vaulttcg.net</a></p>
         </div>
       </div>
@@ -170,16 +208,7 @@
       <h2>2. 23 Static Visual Card Lists (Featured Sets)</h2>
       <div class="table-wrap">
         <table>
-          <thead>
-            <tr>
-              <th>Set Code</th>
-              <th>Set Name</th>
-              <th>Era</th>
-              <th>Cards</th>
-              <th>Release Date</th>
-              <th>Visual Card List</th>
-            </tr>
-          </thead>
+          <thead><tr><th>Set Code</th><th>Set Name</th><th>Era</th><th>Cards</th><th>Release Date</th><th>Visual Card List</th></tr></thead>
           <tbody>
         <tr>
           <td><code>CS3bC</code></td>
@@ -372,19 +401,10 @@
 
     <section>
       <h2>3. Complete 59-SKU GS1 Verified GTIN-13 Catalog</h2>
-      <p>Every SKU below passes GS1 Modulo-10 check-digit validation against physical factory-sealed box bottoms. Multi-box wholesale lots intentionally omit unit GTINs to avoid unit/case aggregation errors.</p>
+      <p>Every SKU below passes GS1 Modulo-10 check-digit validation against physical factory-sealed box bottoms. Multi-box bundles intentionally omit single-unit GTINs to avoid unit/case aggregation errors.</p>
       <div class="table-wrap">
         <table>
-          <thead>
-            <tr>
-              <th>Set Code</th>
-              <th>Product Name</th>
-              <th>Box Format</th>
-              <th>GS1 GTIN-13</th>
-              <th>Category</th>
-              <th>Storefront Page</th>
-            </tr>
-          </thead>
+          <thead><tr><th>Set Code</th><th>Product Name</th><th>Box Format</th><th>GS1 GTIN-13</th><th>Category</th><th>Storefront Page</th></tr></thead>
           <tbody>
         <tr>
           <td><code>CBB2C</code></td>
@@ -867,16 +887,7 @@
       <h2>4. Complete 156-Set Master Directory</h2>
       <div class="table-wrap">
         <table>
-          <thead>
-            <tr>
-              <th>Set Code</th>
-              <th>English Name</th>
-              <th>Era</th>
-              <th>Card Count</th>
-              <th>Release Date</th>
-              <th>Reference Link</th>
-            </tr>
-          </thead>
+          <thead><tr><th>Set Code</th><th>English Name</th><th>Era</th><th>Card Count</th><th>Release Date</th><th>Reference Link</th></tr></thead>
           <tbody>
         <tr>
           <td><code>CSM1aC</code></td>
@@ -2130,9 +2141,8 @@
         </table>
       </div>
     </section>
-
     <footer>
-      <p>Published under the MIT License by <a href="https://vaulttcg.net">Vault 7 TCG</a>. Unopened factory-sealed Simplified Chinese Pokemon TCG boxes with international blue card backs; never weighed, mapped, or searched. Contiguous US 48+D.C. ($0 USD DDP) and Mainland Great Britain (£0 GBP DDP, England/Wales/Scotland excluding Highlands, Islands &amp; NI).</p>
+      <p>Published under the MIT License by <a href="https://vaulttcg.net">Vault 7 TCG</a>. Unopened factory-sealed Simplified Chinese Pokemon TCG boxes with international blue card backs; never weighed, mapped, or searched. Contiguous US 48+D.C. ($0 USD DDP) and Mainland Great Britain (£0 GBP DDP, England/Wales/Scotland excluding Highlands, Islands &amp; NI). <a href="https://vaulttcg.net/pages/vault-7-facts">Verified Store Facts</a> &middot; <a href="https://vaulttcg.net/pages/shipping-policy">Shipping Policy</a> &middot; <a href="https://vaulttcg.net/pages/faq">FAQ</a>.</p>
     </footer>
   </div>
 </body>
