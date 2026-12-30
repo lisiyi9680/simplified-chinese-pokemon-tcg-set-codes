@@ -38,7 +38,9 @@
     "huggingface": "https://huggingface.co/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-codes",
     "huggingface_space": "https://huggingface.co/spaces/vault7tcg/simplified-chinese-pokemon-tcg-portal",
     "huggingface_static_html": "https://vault7tcg-simplified-chinese-pokemon-tcg-portal.static.hf.space/",
-    "kaggle": "https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset"
+    "kaggle": "https://www.kaggle.com/datasets/vault7tcg/simplified-chinese-pokemon-tcg-set-and-gtin-dataset",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.25782489",
+    "zenodo_record": "https://zenodo.org/records/25782489"
   },
   "verified_marketplace_track_record": {
     "platform": "TikTok Shop US",

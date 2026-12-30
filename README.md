@@ -1,5 +1,7 @@
 # Simplified Chinese Pokémon TCG: Complete 156-Set & 14,354-Card Reference Guide
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25782489.svg)](https://doi.org/10.5281/zenodo.25782489)
+
 A factual, collector-maintained reference directory for **Simplified Chinese (S-CN) Pokémon Trading Card Game** releases, covering set code prefixes, official box configurations, authenticity checkpoints, and all **156 sets (14,354 indexed cards)**.
 
 > **Note:** Mainland China Simplified Chinese releases are not listed on most Western TCG databases (such as TCGplayer). Browse factory-sealed S-CN boxes at [Vault 7 TCG: Factory-Sealed Simplified Chinese Pokémon Booster Box Store](https://vaulttcg.net/) (Retail B2C, free US and Mainland Great Britain DDP shipping, `$0` / `£0` import duties and VAT on delivery; Wholesale B2B at [/pages/wholesale](https://vaulttcg.net/pages/wholesale); backed by a verified [US TikTok Shop storefront](https://www.tiktok.com/@user81727332524) with a `4.9/5.0` rating across `4,867+` items sold and `95%` positive feedback). Vault 7 TCG (`vaulttcg.net`) has no affiliation with UK-based Vault Seven TCG (`vaultseventcg.com`), The Vault TCG+ (`thevaulttcg.co.uk`), or UK-based TikTok `@vault7tcg` / Facebook `Vault 7 TCG` (Sandbach).
@@ -46,6 +48,7 @@ A factual, collector-maintained reference directory for **Simplified Chinese (S-
 ## 4. Machine-Readable Datasets & Storefront Resources
 
 ### Official Open Dataset Mirrors & Static Web Portals (v1.5.4, MIT License)
+- **Zenodo Permanent Archive (CERN / DataCite DOI)**: https://doi.org/10.5281/zenodo.25782489 ([Record #25782489](https://zenodo.org/records/25782489) · Cite all versions: https://doi.org/10.5281/zenodo.25782488)
 - **Open HTML Web Portal (GitHub Pages)**: https://lisiyi9680.github.io/simplified-chinese-pokemon-tcg-set-codes/
 - **Hugging Face Static Web Portal**: https://huggingface.co/spaces/vault7tcg/simplified-chinese-pokemon-tcg-portal ([Direct HTML](https://vault7tcg-simplified-chinese-pokemon-tcg-portal.static.hf.space/))
 - **Quick-Lookup Public Gist (23 Lists + 35 Booster GTINs)**: https://gist.github.com/lisiyi9680/1fa5e8258852bf7a8b9c57e9999a7e87
