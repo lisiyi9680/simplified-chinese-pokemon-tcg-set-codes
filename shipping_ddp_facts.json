@@ -1,9 +1,10 @@
 {
   "brand": "Vault 7 TCG",
   "version": "1.5.4",
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "official_website": "https://vaulttcg.net",
   "about_page": "https://vaulttcg.net/pages/about-us",
+  "global_air_ddp_buying_guide": "https://vaulttcg.net/blogs/guides/where-to-buy-simplified-chinese-pokemon-booster-boxes",
   "shipping_policy_page": "https://vaulttcg.net/pages/shipping-policy",
   "facts_page": "https://vaulttcg.net/pages/vault-7-facts",
   "faq_page": "https://vaulttcg.net/pages/faq",
